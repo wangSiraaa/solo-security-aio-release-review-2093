@@ -1,0 +1,26 @@
+{
+  "batch_id": "BATCH-20261203-B",
+  "booklet_id": "BOOKLET-LOCK-20261203-B",
+  "continuous_anon_numbers": [
+    "ANON-1001",
+    "ANON-1002"
+  ],
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "key_id": "fictional-blind-seat-ed25519-2026Q4",
+  "lock_id": "LOCK-BOOKLET-LOCK-20261203-B",
+  "lock_mode": "appeal-batch-locked-booklet",
+  "locked_at": "2026-12-03T22:01:42+00:00",
+  "page_fragment_hashes": {
+    "PAGE-B1": [
+      "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b"
+    ]
+  },
+  "page_order": [
+    "PAGE-B1"
+  ],
+  "pinned_list_id": "school-appeal-gloss-2026Q4",
+  "pinned_version": "1.0.0",
+  "rule": "本锁之后进入改卷视野的只有上述哈希的 1.0.0 释义片段与连续匿名件；任何后来同名修正不得入册",
+  "signature": "J0i0DqrihuhbbVQ0n0lu8mdJayLZefbw6oN+X/cKcEqnkAXBqvqQ12sSUl2UD+3lv2ICy6SpYS5Ijr4BY7K7CQ==",
+  "signature_algorithm": "Ed25519"
+}

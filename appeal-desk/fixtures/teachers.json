@@ -1,0 +1,43 @@
+{
+  "external_graders": [
+    {
+      "base_writing_participation": [],
+      "clean_for_batch_a": true,
+      "name": "闻笛",
+      "school_id": "EXT-SCHOOL-CHENGCHUAN",
+      "school_name": "外校·澄川小学",
+      "teacher_id": "EXT-T-101"
+    },
+    {
+      "base_writing_participation": [
+        "BOOKLET-BASE-20261203/FRAG-G2015-V100"
+      ],
+      "clean_for_batch_a": false,
+      "name": "顾长卿",
+      "school_id": "EXT-SCHOOL-QINGWEN",
+      "school_name": "外校·清汶小学",
+      "teacher_id": "EXT-T-102"
+    },
+    {
+      "base_writing_participation": [],
+      "name": "白渠",
+      "school_id": "EXT-SCHOOL-BAILU",
+      "school_name": "外校·白鹿小学",
+      "teacher_id": "EXT-T-103"
+    }
+  ],
+  "original_teachers": [
+    {
+      "name": "周砚秋",
+      "role": "弦歌小学三年级语文教师；EXAM-XG-C3-YW-20261128-P2 原阅卷教师；订正联兑现人",
+      "school_id": "XIAN-GE-ROOM-01",
+      "teacher_id": "T-XG-01"
+    },
+    {
+      "name": "陆明",
+      "role": "弦歌小学三年级语文教师；EXAM-XG-C3-YW-20261130-P1 原阅卷教师；订正联兑现人",
+      "school_id": "XIAN-GE-ROOM-01",
+      "teacher_id": "T-XG-02"
+    }
+  ]
+}

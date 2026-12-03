@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "declared_at": "2026-12-03T22:01:40+00:00",
+      "effective_at": "2026-12-03T09:40:00+08:00",
+      "reason": "2026-12-03 当天参与同一笔基础编写 BOOKLET-BASE-20261203（FRAG-G2015-V100 眉目条），突然被判回避",
+      "recusal_id": "RECUSE-BATCH-20261203-A-EXT-T-102",
+      "relation": "当天参与同一笔基础编写（BOOKLET-BASE-20261203）的释义条编写",
+      "scope": "batch:BATCH-20261203-A",
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-102"
+    }
+  ],
+  "held_by": "盲改席（独立持有，不向举证席/外校包开放）",
+  "list_id": "RECUSAL-LIST-2026-12",
+  "updated_at": "2026-12-03T22:01:40+00:00"
+}

@@ -1,0 +1,137 @@
+{
+  "corrections": [
+    {
+      "anon_no": "ANON-0001",
+      "appeal_id": null,
+      "case_key": "CASEKEY-E58293DFC85F",
+      "correction": {
+        "blind_item_awarded": 4,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 4,
+        "points": 4,
+        "total_after": 86,
+        "total_before": 86,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-101"
+    },
+    {
+      "anon_no": "ANON-0002",
+      "appeal_id": null,
+      "case_key": "CASEKEY-716F182368B9",
+      "correction": {
+        "blind_item_awarded": 0,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 0,
+        "points": 4,
+        "total_after": 74,
+        "total_before": 74,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-101"
+    },
+    {
+      "anon_no": "ANON-0003",
+      "appeal_id": "APPEAL-2026-1203-007",
+      "case_key": "CASEKEY-5F9644B5CC75",
+      "correction": {
+        "blind_item_awarded": 4,
+        "has_correction": true,
+        "item_delta": 4,
+        "original_item_awarded": 0,
+        "points": 4,
+        "total_after": 82,
+        "total_before": 78,
+        "total_delta": 4
+      },
+      "grader": "EXT-T-101"
+    },
+    {
+      "anon_no": "ANON-0004",
+      "appeal_id": null,
+      "case_key": "CASEKEY-27DC32EC86A5",
+      "correction": {
+        "blind_item_awarded": 0,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 0,
+        "points": 3,
+        "total_after": 81,
+        "total_before": 81,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-101"
+    },
+    {
+      "anon_no": "ANON-0005",
+      "appeal_id": null,
+      "case_key": "CASEKEY-1642F1027DE6",
+      "correction": {
+        "blind_item_awarded": 4,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 4,
+        "points": 4,
+        "total_after": 90,
+        "total_before": 90,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-102"
+    },
+    {
+      "anon_no": "ANON-0006",
+      "appeal_id": null,
+      "case_key": "CASEKEY-54620126A5B2",
+      "correction": {
+        "blind_item_awarded": 4,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 4,
+        "points": 4,
+        "total_after": 88,
+        "total_before": 88,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-103"
+    },
+    {
+      "anon_no": "ANON-0007",
+      "appeal_id": null,
+      "case_key": "CASEKEY-C63ED49292EC",
+      "correction": {
+        "blind_item_awarded": 2,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 2,
+        "points": 2,
+        "total_after": 92,
+        "total_before": 92,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-103"
+    },
+    {
+      "anon_no": "ANON-0008",
+      "appeal_id": null,
+      "case_key": "CASEKEY-E06E0B2DD857",
+      "correction": {
+        "blind_item_awarded": 0,
+        "has_correction": false,
+        "item_delta": 0,
+        "original_item_awarded": 0,
+        "points": 2,
+        "total_after": 77,
+        "total_before": 77,
+        "total_delta": 0
+      },
+      "grader": "EXT-T-103"
+    }
+  ],
+  "quota_after_batch_a": {
+    "consumed_units": 8,
+    "max_review_units": 20,
+    "state_dir": "/workspace/appeal-desk/seat-state"
+  }
+}

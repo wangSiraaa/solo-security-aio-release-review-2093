@@ -1,0 +1,244 @@
+{
+  "forbidden_literal_count": 24,
+  "ok": true,
+  "packet_count": 4,
+  "packets": [
+    {
+      "batch_id": "BATCH-20261203-A",
+      "forbidden_hits": [],
+      "fragment_checks": [
+        {
+          "fragment_id": "FRAG-G2013-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-02.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2014-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-01.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2014-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0001.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2013-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0003.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2014-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0002.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2013-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0004.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        }
+      ],
+      "fragment_hashes_seen": [
+        "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+        "9795f3f180cba5191eeb506ec53699a80b61ef0b152e3beb234d86f0ac473d07"
+      ],
+      "manifest_self_consistent": true,
+      "ok": true,
+      "packet": "EXT-T-101",
+      "scanned_files": [
+        "MANIFEST.json",
+        "README.md",
+        "artifacts/ANON-0001.json",
+        "artifacts/ANON-0002.json",
+        "artifacts/ANON-0003.json",
+        "artifacts/ANON-0004.json",
+        "booklet-lock.sealed.json",
+        "filled-grades/ANON-0001.grade.json",
+        "filled-grades/ANON-0002.grade.json",
+        "filled-grades/ANON-0003.grade.json",
+        "filled-grades/ANON-0004.grade.json",
+        "grading-sheet.template.json",
+        "pages/PAGE-01.json",
+        "pages/PAGE-02.json"
+      ],
+      "teacher_packet_dir": "/workspace/appeal-desk/external-packets/BATCH-20261203-A/EXT-T-101"
+    },
+    {
+      "batch_id": "BATCH-20261203-A",
+      "forbidden_hits": [],
+      "fragment_checks": [
+        {
+          "fragment_id": "FRAG-G2015-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-03.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2015-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0006.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2015-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0005.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        }
+      ],
+      "fragment_hashes_seen": [
+        "78ab5c760a63d3f24836b8b12b31db1da33e9aa7c9ef1dd64523fc1fe8cd0126"
+      ],
+      "manifest_self_consistent": true,
+      "ok": true,
+      "packet": "EXT-T-102",
+      "scanned_files": [
+        "MANIFEST.json",
+        "README.md",
+        "artifacts/ANON-0005.json",
+        "artifacts/ANON-0006.json",
+        "booklet-lock.sealed.json",
+        "filled-grades/ANON-0005.grade.json",
+        "filled-grades/ANON-0006.grade.json",
+        "grading-sheet.template.json",
+        "pages/PAGE-03.json"
+      ],
+      "teacher_packet_dir": "/workspace/appeal-desk/external-packets/BATCH-20261203-A/EXT-T-102"
+    },
+    {
+      "batch_id": "BATCH-20261203-A",
+      "forbidden_hits": [],
+      "fragment_checks": [
+        {
+          "fragment_id": "FRAG-G2016-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-04.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2015-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-03-R2.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2016-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0007.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2015-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0006.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2016-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-0008.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        }
+      ],
+      "fragment_hashes_seen": [
+        "3fc1d692414aa548a44e3ba9de6a9ac22daa84ef7c516836f99699339e422e19",
+        "78ab5c760a63d3f24836b8b12b31db1da33e9aa7c9ef1dd64523fc1fe8cd0126"
+      ],
+      "manifest_self_consistent": true,
+      "ok": true,
+      "packet": "EXT-T-103",
+      "scanned_files": [
+        "MANIFEST.json",
+        "README.md",
+        "TRANSFER-ADDENDUM.md",
+        "artifacts/ANON-0006.json",
+        "artifacts/ANON-0007.json",
+        "artifacts/ANON-0008.json",
+        "booklet-lock.sealed.json",
+        "filled-grades/ANON-0006.grade.json",
+        "filled-grades/ANON-0007.grade.json",
+        "filled-grades/ANON-0008.grade.json",
+        "grading-sheet.template.json",
+        "pages/PAGE-03-R2.json",
+        "pages/PAGE-04.json"
+      ],
+      "teacher_packet_dir": "/workspace/appeal-desk/external-packets/BATCH-20261203-A/EXT-T-103"
+    },
+    {
+      "batch_id": "BATCH-20261203-B",
+      "forbidden_hits": [],
+      "fragment_checks": [
+        {
+          "fragment_id": "FRAG-G2018-V100",
+          "hash_matches_lock": true,
+          "path": "PAGE-B1.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2018-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-1001.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        },
+        {
+          "fragment_id": "FRAG-G2018-V100",
+          "hash_matches_lock": true,
+          "open_to_third_party": true,
+          "path": "artifacts/ANON-1002.json",
+          "version": "1.0.0",
+          "version_is_pinned_1_0_0": true
+        }
+      ],
+      "fragment_hashes_seen": [
+        "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b"
+      ],
+      "manifest_self_consistent": true,
+      "ok": true,
+      "packet": "EXT-T-103",
+      "scanned_files": [
+        "MANIFEST.json",
+        "README.md",
+        "artifacts/ANON-1001.json",
+        "artifacts/ANON-1002.json",
+        "booklet-lock.sealed.json",
+        "filled-grades/ANON-1001.grade.json",
+        "filled-grades/ANON-1002.grade.json",
+        "grading-sheet.template.json",
+        "pages/PAGE-B1.json"
+      ],
+      "teacher_packet_dir": "/workspace/appeal-desk/external-packets/BATCH-20261203-B/EXT-T-103"
+    }
+  ]
+}

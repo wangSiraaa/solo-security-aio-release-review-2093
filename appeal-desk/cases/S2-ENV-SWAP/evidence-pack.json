@@ -1,0 +1,102 @@
+{
+  "adjudication_allowed": false,
+  "blockers": [
+    "SUBMITTED_PACKAGE_HAS_NO_EXAM_TIME_ELIGIBLE_FRAGMENT",
+    "ONLY_LATER_CURRENT_VERSION_PRESENT",
+    "NO_HISTORICAL_DETERMINATION_MATERIAL"
+  ],
+  "case_id": "S2-ENV-SWAP",
+  "crosscheck": null,
+  "crosscheck_warnings": [],
+  "current_or_other_candidates": [
+    {
+      "fragment_id": "FRAG-G2013-V110",
+      "fragment_sha256": "78bb534da87e3134a4f7cca073006aa18b4d1ed5b4a09fe09790ecdba0f55bff",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "maintenance_branch": "maint/gloss-2013-same-name-fix",
+      "released_at": "2026-12-01",
+      "version": "1.1.0",
+      "why_not_pinned": "发布晚于考试或与考试当天观察哈希不一致；属后来解释/现值，不得改判"
+    }
+  ],
+  "environment": {
+    "bundle_id": "qianzi-appeal-gloss-fix-1.1.0",
+    "environment_id": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+    "manifest": {
+      "bundle_id": "qianzi-appeal-gloss-fix-1.1.0",
+      "environment_id": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+      "file_count": 12,
+      "manifest_present": true,
+      "mismatches": [],
+      "ok": true
+    },
+    "requested": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+    "resolved_path": "/workspace/appeal-desk/fixtures/environments/env-b-current-same-name-fix"
+  },
+  "exam_held_at": "2026-11-28T10:05:00+08:00",
+  "note": "无法从提交装包与在案材料还原考试当时释义；盲改席不得改分，更不得用装包内现行/后来版本替代。",
+  "pinned_fragment": null,
+  "produced_by": "举证席",
+  "real_lookup_entry": {
+    "entrypoint": "mojiao.native_legacy:resolve",
+    "result": {
+      "canonical": "讲究",
+      "classroom_id": "EXAM-ENV-B-CURRENT-FIX-20261201",
+      "dictionary_version": "1.1.0",
+      "egress_performed": false,
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "implementation": "native_legacy",
+      "internal_word_id": "G-2013",
+      "query": "讲究",
+      "source_list": "school-appeal-gloss-2026Q4",
+      "status": "ok",
+      "word_id": "2013"
+    },
+    "returncode": 0,
+    "stderr": ""
+  },
+  "requested_word": "2013",
+  "rule": "BLIND_SEAT_ADJUDICATES_AGAINST_THE_EXAM_TIME_INSTALLED_VERSION_ONLY;LATER_SAME_NAME_MAINTENANCE_FIX_IS_INADMISSIBLE",
+  "status": "EVIDENCE_UNRESOLVED_VERSION",
+  "third_party_openable_fragments": [
+    {
+      "fragment_id": "FRAG-G2013-V110",
+      "fragment_sha256": "78bb534da87e3134a4f7cca073006aa18b4d1ed5b4a09fe09790ecdba0f55bff",
+      "gloss": "讲究：①对事物的认识或做法要求高而严格；精心（他做事很讲究）。②讲求；重视（讲究实效）。③精美。④值得注意或推敲的内容。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "他做事很讲究",
+          "label": "对事物的认识或做法要求高而严格；精心",
+          "sense_no": 1
+        },
+        {
+          "example": "讲究实效",
+          "label": "讲求；重视",
+          "sense_no": 2
+        },
+        {
+          "example": "布置得很讲究",
+          "label": "精美",
+          "sense_no": 3
+        },
+        {
+          "example": "这里面大有讲究",
+          "label": "值得注意或推敲的内容",
+          "sense_no": 4
+        }
+      ],
+      "version": "1.1.0"
+    }
+  ],
+  "word_number_relations": [
+    {
+      "entry_id": "G-2013",
+      "legacy_id": "2013",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "query": "讲究",
+      "version": "1.1.0",
+      "wordlist_path": "wordlists/school-appeal-gloss-fixed-1.1.0.json"
+    }
+  ]
+}

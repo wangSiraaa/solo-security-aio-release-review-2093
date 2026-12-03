@@ -1,0 +1,18 @@
+{
+  "batch_id": "BATCH-20261203-A",
+  "grading_sheet": [
+    {
+      "anon_no": "ANON-0007",
+      "awarded": null,
+      "note": "脱网判分后填写",
+      "verdict": null
+    },
+    {
+      "anon_no": "ANON-0008",
+      "awarded": null,
+      "note": "脱网判分后填写",
+      "verdict": null
+    }
+  ],
+  "teacher_id": "EXT-T-103"
+}

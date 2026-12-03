@@ -1,0 +1,15 @@
+{
+  "anon_no": "ANON-0004",
+  "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-02-EXT-T-101",
+  "batch_id": "BATCH-20261203-A",
+  "expected_awarded": 0,
+  "grade_id": "GRADE-BATCH-20261203-A-ANON-0004",
+  "graded_at": "2026-12-03T22:01:40+00:00",
+  "graded_offline": true,
+  "note": "按锁定片段 FRAG-G2013-V100@1.0.0 的 rubric：作答 D 对正确项 B，给 0/3 分",
+  "rubric_correct_response": "B",
+  "student_response": "D",
+  "teacher_awarded": 0,
+  "teacher_id": "EXT-T-101",
+  "verdict": "student_answer_differs_from_pinned_rubric"
+}

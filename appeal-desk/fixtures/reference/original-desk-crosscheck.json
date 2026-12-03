@@ -1,0 +1,106 @@
+{
+  "appeal_ids": [
+    "APPEAL-2026-1203-007",
+    "APPEAL-2026-1203-014"
+  ],
+  "crosscheck_id": "DESK-XCHECK-20261203-007",
+  "local_observation_summary": "考试当天在装包 A 内经 mojiao.native_legacy:resolve 查 2013/2018，均返回 list_id=school-appeal-gloss-2026Q4、dictionary_version=1.0.0；查词全程离线、egress_performed=false。",
+  "observed_lookups": [
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "mojiao.cli",
+        "--bundle-root",
+        "/workspace/appeal-desk/fixtures/environments/env-a-exam-source",
+        "lookup",
+        "2013"
+      ],
+      "at": "2026-11-28T10:12:31+08:00",
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "environment_path": "/workspace/appeal-desk/fixtures/environments/env-a-exam-source",
+      "observation_id": "LOOKUP-OBS-2013",
+      "origin": "原复核台·教室真实查词入口本地观察",
+      "probe": {
+        "result": {
+          "canonical": "讲究",
+          "classroom_id": "EXAM-ENV-A-GLOSS-20261128",
+          "dictionary_version": "1.0.0",
+          "egress_performed": false,
+          "entrypoint": "mojiao.native_legacy:resolve",
+          "implementation": "native_legacy",
+          "internal_word_id": "G-2013",
+          "query": "讲究",
+          "source_list": "school-appeal-gloss-2026Q4",
+          "status": "ok",
+          "word_id": "2013"
+        },
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "mojiao.cli",
+        "--bundle-root",
+        "/workspace/appeal-desk/fixtures/environments/env-a-exam-source",
+        "lookup",
+        "2018"
+      ],
+      "at": "2026-11-30T14:20:00+08:00",
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "environment_path": "/workspace/appeal-desk/fixtures/environments/env-a-exam-source",
+      "observation_id": "LOOKUP-OBS-2018",
+      "origin": "原复核台·教室真实查词入口本地观察",
+      "probe": {
+        "result": {
+          "canonical": "酝酿",
+          "classroom_id": "EXAM-ENV-A-GLOSS-20261128",
+          "dictionary_version": "1.0.0",
+          "egress_performed": false,
+          "entrypoint": "mojiao.native_legacy:resolve",
+          "implementation": "native_legacy",
+          "internal_word_id": "G-2018",
+          "query": "酝酿",
+          "source_list": "school-appeal-gloss-2026Q4",
+          "status": "ok",
+          "word_id": "2018"
+        },
+        "returncode": 0,
+        "stderr": ""
+      }
+    }
+  ],
+  "produced_by": "原复核台（可从教室真实查词入口与背书记录对到词表/约定/观察）",
+  "real_lookup_entry": {
+    "caller_contract_id": "caller/legacy-wordid-v1",
+    "contract_hash_matches_endorsement": true,
+    "contract_sha256": "14ccd31d105a01cc9d5bb49c298977b8b2debf31fad677dd89686c432abaf01f",
+    "endorsement_id": "END-QIANZI-BRANCH-1396",
+    "endorsement_signature_verified": true,
+    "entrypoint": "mojiao.native_legacy:resolve",
+    "entrypoint_file": "mojiao/native_legacy.py",
+    "entrypoint_hash_matches_endorsement": true,
+    "entrypoint_sha256": "0b44ad18beb3864a072f40331c16b960c347daffa54b5008d4d5839d96c2ce51"
+  },
+  "wordlist_used_at_exam": {
+    "list_id": "school-appeal-gloss-2026Q4",
+    "path_in_env": "wordlists/school-appeal-gloss-exam-1.0.0.json",
+    "sha256": "8deae436c17e47c4f97b8776248da8fd283efd4701b503ef7cd539e76b1061ce",
+    "version": "1.0.0",
+    "word_numbers": {
+      "2013": {
+        "entry_id": "G-2013",
+        "fragment_id": "FRAG-G2013-V100",
+        "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8"
+      },
+      "2018": {
+        "entry_id": "G-2018",
+        "fragment_id": "FRAG-G2018-V100",
+        "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b"
+      }
+    }
+  }
+}

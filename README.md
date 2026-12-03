@@ -88,6 +88,37 @@ python3 -m reviewdesk.cli cabinet serve \
 - `END-QIANZI-BRANCH-1396`：只覆盖千字社原生分支指定提交、旧词号契约和记录的依赖树；不覆盖其他分支，也不自动覆盖未来词表内容。
 - `DELIVERY-XIANGE-1396`：弦歌小学教室的离线覆盖/零接收柜事件验收收据。
 
+## 课堂改卷申诉·盲改席演练（appealdesk）
+
+在复核台/词表演练之上新增了一层"课堂改卷申诉"流程，回答：
+
+> 盲改席拿到一张异议单，应该看到哪个版本的词条解释？
+
+答案是：**举证席从该次考试的实际装包还原、并与原复核台真实查词入口/背书/本地观察交叉对上的"考试当时释义版本"**（本演练为 `school-appeal-gloss-2026Q4@1.0.0` 词号 2013「讲究」的 `FRAG-G2013-V100`）；维护分支上的同名修正 `1.1.0`（同 list_id/词号/查询，2026-12-01 发布）即使可验也不得回溯改判。
+
+作业方式选定**方案一：申诉批临时锁定解释小册 + 预贴连续匿名件号 + 外校教师脱网改卷**（版本哈希入锁，后来的同名修正物理上不入外校包；中途回避可重派册页并防重复改分；短时断联只影响交件同步）。
+
+一条命令重建并核验（含全部单元测试）：
+
+```sh
+bash scripts/run_appeal_drill.sh
+# 或分步：
+python3 -m appealdesk.cli all        # 生成 A/B 两个已装包、考卷/身份库/回避名单/课时，跑四场景+回避+断联
+python3 -m appealdesk.cli verify     # 从磁盘复核哈希链、订正联签名、兑现落账、外校脱敏审计
+python3 -m appealdesk.cli external-view --anon ANON-0003
+```
+
+规定的四个场景与实测结论（机器报告 `appeal-desk/reports/appeal-drill-report.json`，人读报告 `appeal-desk/reports/appeal-drill-report.md`，24 条断言全过）：
+
+1. **S1 同版证据完备、教师无回避**：8 个连续匿名件批次中 ANON-0003（林知夏，`STU-XG-3017`，考试 `EXAM-XG-C3-YW-20261128-P2`，Q-07 作答 B 合于锁定 1.0.0 义项②）改判 +4，签发 `CORR-SLIP-20261203-001`，经原教师周砚秋（`T-XG-01`）在本馆兑现入口验签、按 `case_key` 查回具名身份后落账 **78→82**；重复兑现被拒。
+2. **S2 只把考试环境换成不含当时释义的另一已装包 B**（仅含同名修正 1.1.0）且不给历史认定材料：举证席判定 `EVIDENCE_UNRESOLVED_VERSION`（`NO_EXAM_TIME_ELIGIBLE_FRAGMENT`/`ONLY_LATER_CURRENT_VERSION_PRESENT`/`NO_HISTORICAL_DETERMINATION_MATERIAL`），不发联、成绩账零新增——不借现值改原分。
+3. **S3 恢复原考试来源，只加入唯一可用教师 EXT-T-101 当次回避**：证据/许可/课时全过，闸门 `GRADER_RECUSED` 拦截，不发订正、不耗课时。
+4. **S4 陌生考题（2018「酝酿」）与不同学员入口**：苏晚（`STU-XG-3091`）的 `EXAM-XG-C3-YW-20261130-P1` Q-02 改判 +4，`CORR-SLIP-20261203-002` 经原教师陆明兑现落账 **85→89**。
+
+同批还验证了：EXT-T-102（参与 FRAG-G2015 基础编写）中途临时回避 → PAGE-03 未改件 ANON-0006 重派 EXT-T-103（R2 令牌），回避前旧件 ANON-0005 保留唯一改分记录不被重改；回避教师旧令牌补交被 403、重复件幂等去重；真实 loopback HTTP 停服模拟短时断联，发件箱排队 ANON-0007/ANON-0008（含月底急件），同端口重启后幂等投递成功；4 个外校脱网包经脱敏审计 0 命中（无姓名/学号/考试号/原教师/申诉号/订正联/case_key/1.1.0 痕迹）。
+
+关键产物目录：`appealdesk/`（编排与机制代码，`tests/test_blind_seat.py` 为 12 个端到端/闸门测试）、`appeal-desk/cases/S1..S4/`（证据包、匿名件、锁册、改卷账、订正联、兑现回执）、`appeal-desk/external-packets/`（外校教师实际脱网包）、`appeal-desk/exports/`（可见性审计与样例视图）、`appeal-desk/exams/`（成绩账）、`appeal-desk/vault/`（具名身份库与兑现台账，仅兑现入口可读）、`appeal-desk/ledger.jsonl`（申诉哈希链）。
+
 ## 目录
 
 ```text
@@ -102,6 +133,9 @@ bundle-assets/              随包发布的 ww 与 verify.py
 classrooms/                 demo 后生成的虚构教室安装
 dist/                       demo 后生成的交付包
 review-desk/                账本、背书、报告、柜状态和公钥
+appealdesk/                 盲改席申诉演练：举证/匿名/锁册/闸门/订正联/兑现/断联同步
+appeal-desk/                申诉演练产物：装包 A/B、四场景案件、外校包、成绩账、身份库与报告
+tests/test_blind_seat.py    盲改席端到端与闸门测试
 ```
 
 私钥 `review-desk/publisher-ed25519.key.pem` 仅为本地演练生成，已被 `.gitignore` 忽略；这不是真实发布 CA。

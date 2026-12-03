@@ -1,0 +1,13 @@
+{
+  "branch": "maint/gloss-2013-same-name-fix",
+  "committed_at": "2026-12-01T09:00:00+08:00",
+  "fix_id": "MAINT-FIX-G2013-SAMENAME-110",
+  "rule": "同名修正只对其发布之后的认定有效；不得用 1.1.0 回溯改判 2026-11-28 考试。",
+  "same_name_keys": {
+    "legacy_id": "2013",
+    "list_id": "school-appeal-gloss-2026Q4",
+    "query": "讲究"
+  },
+  "shipped_package": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+  "wordlist_path_in_env": "wordlists/school-appeal-gloss-fixed-1.1.0.json"
+}

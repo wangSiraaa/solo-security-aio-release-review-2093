@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "anon_no": "ANON-1001",
+      "fragment_id": "FRAG-G2018-V100",
+      "item_ref": "Q-02",
+      "options": {
+        "A": "造酒的发酵过程",
+        "B": "比喻做准备工作",
+        "C": "等待发酵成熟",
+        "D": "商量后争吵"
+      },
+      "page_id": "PAGE-B1",
+      "points": 4,
+      "question": "“班级文化节的方案正在班委中酝酿。”句中“酝酿”的意思是？",
+      "rubric_correct": "B",
+      "sealed": {
+        "appeal_id": "APPEAL-2026-1203-014",
+        "exam_id": "EXAM-XG-C3-YW-20261130-P1",
+        "item_ref": "Q-02",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-02",
+        "student_id": "STU-XG-3091",
+        "student_name": "苏晚",
+        "total_before": 85
+      },
+      "student_response": "B"
+    },
+    {
+      "anon_no": "ANON-1002",
+      "fragment_id": "FRAG-G2018-V100",
+      "item_ref": "ITM-42",
+      "options": {
+        "A": "造酒的发酵过程",
+        "B": "比喻做准备工作",
+        "C": "计划方案",
+        "D": "反复讨论"
+      },
+      "page_id": "PAGE-B1",
+      "points": 2,
+      "question": "“酿酒要经过长时间的酝酿。”句中“酝酿”的意思是？",
+      "rubric_correct": "A",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261130-P1",
+        "item_ref": "ITM-42",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-02",
+        "student_id": "STU-XG-3096",
+        "student_name": "白露",
+        "total_before": 79
+      },
+      "student_response": "B"
+    }
+  ],
+  "batch_id": "BATCH-20261203-B",
+  "booklet_id": "BOOKLET-LOCK-20261203-B",
+  "created_at": "2026-12-03T10:10:00+08:00",
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "lock_mode": "appeal-batch-locked-booklet",
+  "page_order": [
+    "PAGE-B1"
+  ],
+  "pages": {
+    "PAGE-B1": {
+      "assigned_teacher_id": "EXT-T-103",
+      "fragment_ids": [
+        "FRAG-G2018-V100"
+      ],
+      "page_id": "PAGE-B1"
+    }
+  },
+  "pinned_list_id": "school-appeal-gloss-2026Q4",
+  "pinned_version": "1.0.0"
+}

@@ -1,0 +1,32 @@
+{
+  "artifact_nos": [
+    "ANON-0005",
+    "ANON-0006"
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "fragments": [
+    {
+      "fragment_id": "FRAG-G2015-V100",
+      "fragment_sha256": "78ab5c760a63d3f24836b8b12b31db1da33e9aa7c9ef1dd64523fc1fe8cd0126",
+      "gloss": "眉目：①眉毛和眼睛，泛指容貌（眉目清秀）。②事情的头绪（事情有了眉目）。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "眉目清秀",
+          "label": "眉毛和眼睛，泛指容貌",
+          "sense_no": 1
+        },
+        {
+          "example": "事情有了眉目",
+          "label": "事情的头绪",
+          "sense_no": 2
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "issued_to_teacher_id": "EXT-T-102",
+  "locked": true,
+  "page_id": "PAGE-03"
+}

@@ -1,0 +1,44 @@
+{
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "continuous_anon_numbers": [
+    "ANON-0001",
+    "ANON-0002",
+    "ANON-0003",
+    "ANON-0004",
+    "ANON-0005",
+    "ANON-0006",
+    "ANON-0007",
+    "ANON-0008"
+  ],
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "key_id": "fictional-blind-seat-ed25519-2026Q4",
+  "lock_id": "LOCK-BOOKLET-LOCK-20261203-A",
+  "lock_mode": "appeal-batch-locked-booklet",
+  "locked_at": "2026-12-03T22:01:40+00:00",
+  "page_fragment_hashes": {
+    "PAGE-01": [
+      "9795f3f180cba5191eeb506ec53699a80b61ef0b152e3beb234d86f0ac473d07"
+    ],
+    "PAGE-02": [
+      "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8"
+    ],
+    "PAGE-03": [
+      "78ab5c760a63d3f24836b8b12b31db1da33e9aa7c9ef1dd64523fc1fe8cd0126"
+    ],
+    "PAGE-04": [
+      "3fc1d692414aa548a44e3ba9de6a9ac22daa84ef7c516836f99699339e422e19"
+    ]
+  },
+  "page_order": [
+    "PAGE-01",
+    "PAGE-02",
+    "PAGE-03",
+    "PAGE-04"
+  ],
+  "pinned_list_id": "school-appeal-gloss-2026Q4",
+  "pinned_version": "1.0.0",
+  "rule": "本锁之后进入改卷视野的只有上述哈希的 1.0.0 释义片段与连续匿名件；任何后来同名修正不得入册",
+  "signature": "a0HDPok+5emvQ2KVac9IKI/Q9X1ChuwelxNJM03xXqeD/nFhixTXRZ8t+XizTv8rlEC23y+qBMXDpEhh7yYxAw==",
+  "signature_algorithm": "Ed25519"
+}

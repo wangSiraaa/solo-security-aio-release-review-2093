@@ -1,0 +1,115 @@
+{
+  "adjudication_allowed": true,
+  "blockers": [],
+  "case_id": "S4-STRANGER-ENTRY",
+  "crosscheck": {
+    "contract_hash_matches_endorsement": true,
+    "crosscheck_id": "DESK-XCHECK-20261203-007",
+    "entrypoint_hash_matches_endorsement": true,
+    "entrypoint_signature_verified": true,
+    "matching_fragment_in_package": true,
+    "observed_fragment_id": "FRAG-G2018-V100",
+    "observed_fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b"
+  },
+  "crosscheck_warnings": [],
+  "current_or_other_candidates": [],
+  "environment": {
+    "bundle_id": "qianzi-exam-gloss-2026.11.28",
+    "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+    "manifest": {
+      "bundle_id": "qianzi-exam-gloss-2026.11.28",
+      "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+      "file_count": 13,
+      "manifest_present": true,
+      "mismatches": [],
+      "ok": true
+    },
+    "requested": "ENV-A-XG-GLOSS-EXAM-20261128",
+    "resolved_path": "/workspace/appeal-desk/fixtures/environments/env-a-exam-source"
+  },
+  "exam_held_at": "2026-11-30T14:00:00+08:00",
+  "note": "已还原考试当时释义版本并锁定片段哈希，可生成去名复核件与锁定小册页。",
+  "pinned_fragment": {
+    "canonical": "酝酿",
+    "entry_id": "G-2018",
+    "exam_time_eligible": true,
+    "fragment_id": "FRAG-G2018-V100",
+    "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b",
+    "gloss": "酝酿：①造酒的发酵过程。②比喻做准备工作（方案还在班委中酝酿；酝酿候选人）。",
+    "legacy_id": "2018",
+    "list_id": "school-appeal-gloss-2026Q4",
+    "maintenance_branch": null,
+    "open_to_third_party": true,
+    "query": "酝酿",
+    "released_at": "2026-11-18",
+    "senses": [
+      {
+        "example": "酿酒要经过酝酿",
+        "label": "造酒的发酵过程",
+        "sense_no": 1
+      },
+      {
+        "example": "方案还在班委中酝酿",
+        "label": "比喻做准备工作",
+        "sense_no": 2
+      }
+    ],
+    "update_type": null,
+    "version": "1.0.0",
+    "wordlist_path": "wordlists/school-appeal-gloss-exam-1.0.0.json",
+    "wordlist_sha256": "8deae436c17e47c4f97b8776248da8fd283efd4701b503ef7cd539e76b1061ce"
+  },
+  "produced_by": "举证席",
+  "real_lookup_entry": {
+    "entrypoint": "mojiao.native_legacy:resolve",
+    "result": {
+      "canonical": "酝酿",
+      "classroom_id": "EXAM-ENV-A-GLOSS-20261128",
+      "dictionary_version": "1.0.0",
+      "egress_performed": false,
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "implementation": "native_legacy",
+      "internal_word_id": "G-2018",
+      "query": "酝酿",
+      "source_list": "school-appeal-gloss-2026Q4",
+      "status": "ok",
+      "word_id": "2018"
+    },
+    "returncode": 0,
+    "stderr": ""
+  },
+  "requested_word": "2018",
+  "rule": "BLIND_SEAT_ADJUDICATES_AGAINST_THE_EXAM_TIME_INSTALLED_VERSION_ONLY;LATER_SAME_NAME_MAINTENANCE_FIX_IS_INADMISSIBLE",
+  "status": "EVIDENCE_COMPLETE_SAME_VERSION",
+  "third_party_openable_fragments": [
+    {
+      "fragment_id": "FRAG-G2018-V100",
+      "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b",
+      "gloss": "酝酿：①造酒的发酵过程。②比喻做准备工作（方案还在班委中酝酿；酝酿候选人）。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "酿酒要经过酝酿",
+          "label": "造酒的发酵过程",
+          "sense_no": 1
+        },
+        {
+          "example": "方案还在班委中酝酿",
+          "label": "比喻做准备工作",
+          "sense_no": 2
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "word_number_relations": [
+    {
+      "entry_id": "G-2018",
+      "legacy_id": "2018",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "query": "酝酿",
+      "version": "1.0.0",
+      "wordlist_path": "wordlists/school-appeal-gloss-exam-1.0.0.json"
+    }
+  ]
+}

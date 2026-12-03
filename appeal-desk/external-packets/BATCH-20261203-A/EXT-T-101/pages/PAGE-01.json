@@ -1,0 +1,27 @@
+{
+  "artifact_nos": [
+    "ANON-0001",
+    "ANON-0002"
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "fragments": [
+    {
+      "fragment_id": "FRAG-G2014-V100",
+      "fragment_sha256": "9795f3f180cba5191eeb506ec53699a80b61ef0b152e3beb234d86f0ac473d07",
+      "gloss": "推敲：比喻斟酌字句，反复琢磨。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "推敲诗句",
+          "label": "斟酌字句，反复琢磨",
+          "sense_no": 1
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "issued_to_teacher_id": "EXT-T-101",
+  "locked": true,
+  "page_id": "PAGE-01"
+}

@@ -1,0 +1,14 @@
+{
+  "file_count": 8,
+  "files": {
+    "README.md": "e6f190e919b0779ec74cf21eb58e03195f0007d5b09b23fb0eb57be677f740fb",
+    "artifacts/ANON-1001.json": "585057d1d9f12337800d05335fa4f85f7824c98337a908bcb4fbfa8aa3d2256e",
+    "artifacts/ANON-1002.json": "f122bb22e05c2cbb9a7b59ecf48ce1c768ca10ba8d110ec0ff2313cfc99fe455",
+    "booklet-lock.sealed.json": "f05f48c1d0c4a743cceffeb3517b407bb1ba433000cec9d5cde415ba689b72e1",
+    "filled-grades/ANON-1001.grade.json": "607a72899402b6e26a6ff43f7b257b347d12262904b507064d3af906a8e66855",
+    "filled-grades/ANON-1002.grade.json": "1d4e8659924bbc5e8712e6f534034e97d67d2de7b80c0625cfa70b85f6bbb7f2",
+    "grading-sheet.template.json": "3473c9b046d74893595e77fe42791c866c61d38f1198c99336afcc16a1db930a",
+    "pages/PAGE-B1.json": "9fb219eb73dddb784bb9533c6868043e360afb48ff963e915c13a899aa961b52"
+  },
+  "packet": "EXT-T-103"
+}

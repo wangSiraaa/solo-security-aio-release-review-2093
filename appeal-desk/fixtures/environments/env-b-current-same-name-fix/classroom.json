@@ -1,0 +1,10 @@
+{
+  "caller_contract": "caller/legacy-wordid-v1",
+  "classroom_id": "EXAM-ENV-B-CURRENT-FIX-20261201",
+  "display_name": "虚构·另一已装包 B（维护分支同名修正 1.1.0 组合包，2026-12-01 安装）",
+  "entrypoint": "mojiao.native_legacy:resolve",
+  "environment_id": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+  "external_lookup_enabled": false,
+  "network_policy": "deny",
+  "wordlist_glob": "wordlists/*.json"
+}

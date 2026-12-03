@@ -1,0 +1,38 @@
+{
+  "anon_no": "ANON-0003",
+  "appeal_id": "APPEAL-2026-1203-007",
+  "batch_id": "BATCH-20261203-A",
+  "blind_grade": {
+    "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-02-EXT-T-101",
+    "grade_id": "GRADE-BATCH-20261203-A-ANON-0003",
+    "grader_teacher_id": "EXT-T-101",
+    "verdict": "student_answer_matches_pinned_rubric"
+  },
+  "case_key": "CASEKEY-5F9644B5CC75",
+  "correction": {
+    "blind_item_awarded": 4,
+    "has_correction": true,
+    "item_delta": 4,
+    "original_item_awarded": 0,
+    "points": 4,
+    "total_after": 82,
+    "total_before": 78,
+    "total_delta": 4
+  },
+  "issued_at": "2026-12-03T22:01:42+00:00",
+  "issued_by": "本馆·盲改席（BLIND-SEAT）",
+  "key_id": "fictional-blind-seat-ed25519-2026Q4",
+  "pinned_version": {
+    "fragment_id": "FRAG-G2013-V100",
+    "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+    "list_id": "school-appeal-gloss-2026Q4",
+    "rule": "考试当时实际装包还原版本；后来同名修正未采用",
+    "version": "1.0.0"
+  },
+  "redeem_rule": "仅限该考试的原任课/原阅卷教师在本馆兑现入口凭联兑现；具名身份由兑现入口按 case_key 查回",
+  "signature": "KkNWrhjoAYQTrD2OCfpDZz1ppfdDOpJpIYBhl0JICwGbdNR2Lt/mkOuwKWeBxhVS5EZe/QNShE6XptZIuO/9DQ==",
+  "signature_algorithm": "Ed25519",
+  "slip_id": "CORR-SLIP-20261203-001",
+  "slip_kind": "CLASSROOM_GRADING_CORRECTION",
+  "status": "ISSUED"
+}

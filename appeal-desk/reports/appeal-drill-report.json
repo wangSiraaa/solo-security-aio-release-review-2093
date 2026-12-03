@@ -1,0 +1,690 @@
+{
+  "assertions": [
+    {
+      "detail": {
+        "crosscheck": {
+          "contract_hash_matches_endorsement": true,
+          "crosscheck_id": "DESK-XCHECK-20261203-007",
+          "entrypoint_hash_matches_endorsement": true,
+          "entrypoint_signature_verified": true,
+          "matching_fragment_in_package": true,
+          "observed_fragment_id": "FRAG-G2013-V100",
+          "observed_fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8"
+        },
+        "pinned": {
+          "fragment_id": "FRAG-G2013-V100",
+          "sha256": "44344f2c0e4ffacf7d44",
+          "version": "1.0.0"
+        },
+        "status": "EVIDENCE_COMPLETE_SAME_VERSION"
+      },
+      "name": "S1 证据完备：2013 锁定为考试当时 1.0.0/FRAG-G2013-V100",
+      "passed": true
+    },
+    {
+      "detail": [
+        "FRAG-G2013-V100",
+        "FRAG-G2014-V100",
+        "FRAG-G2015-V100",
+        "FRAG-G2016-V100",
+        "FRAG-G2018-V100"
+      ],
+      "name": "装包 A 含全部 5 个可开放 1.0.0 片段",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 1,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0001"
+      },
+      "name": "交件成功 ANON-0001",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 2,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0002"
+      },
+      "name": "交件成功 ANON-0002",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 3,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0003"
+      },
+      "name": "交件成功 ANON-0003",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 4,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0004"
+      },
+      "name": "交件成功 ANON-0004",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 5,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0005"
+      },
+      "name": "交件成功 ANON-0005",
+      "passed": true
+    },
+    {
+      "detail": {
+        "error": "assignment ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-102 for teacher EXT-T-102 is RECUSED_REVOKED（回避/重派后旧令牌作废）",
+        "error_code": "ASSIGNMENT_INVALID",
+        "ok": false
+      },
+      "name": "回避教师旧令牌补交被拒（403 ASSIGNMENT_INVALID/RECUSED）",
+      "passed": true
+    },
+    {
+      "detail": {
+        "anon_no": "ANON-0003",
+        "duplicate": true,
+        "grade_id": "GRADE-BATCH-20261203-A-ANON-0003",
+        "message": "anon ANON-0003 already graded by EXT-T-101 (grade GRADE-BATCH-20261203-A-ANON-0003)",
+        "ok": true
+      },
+      "name": "同一匿名件重复交件被幂等去重",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": false,
+        "intake_seq": 6,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0006"
+      },
+      "name": "重派件 ANON-0006 由 T-103 新令牌成功摄入",
+      "passed": true
+    },
+    {
+      "detail": {
+        "cut_at": "2026-12-03T22:01:41+00:00",
+        "events_after_restore": [
+          {
+            "event": "delivered",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+            "phase": "up",
+            "response": {
+              "duplicate": false,
+              "intake_seq": 7,
+              "ok": true,
+              "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0007"
+            }
+          },
+          {
+            "event": "delivered",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0008",
+            "phase": "up",
+            "response": {
+              "duplicate": false,
+              "intake_seq": 8,
+              "ok": true,
+              "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0008"
+            }
+          }
+        ],
+        "events_while_down": [
+          {
+            "error": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+            "event": "network_unavailable",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+            "phase": "down"
+          }
+        ],
+        "mode_b_contrast_probe": {
+          "consequence": "本月底最后一份急申诉在方案二下必须等线路可用才能取版本/件号并改卷；方案一锁册已在本地，改卷未中断",
+          "during_outage": "在线抽取 /extract/2013 连接被拒",
+          "scheme": "B 每次请求在线取得现行抽取结果和匿名件号"
+        },
+        "outage_seconds_approx": 0.353,
+        "outbox_flush_after_restore": {
+          "delivered": [
+            "GRADE-BATCH-20261203-A-ANON-0007",
+            "GRADE-BATCH-20261203-A-ANON-0008"
+          ],
+          "network_down": false,
+          "pending": [],
+          "rejected": []
+        },
+        "outbox_flush_while_down": {
+          "delivered": [],
+          "network_down": true,
+          "pending": [
+            "GRADE-BATCH-20261203-A-ANON-0007"
+          ],
+          "rejected": []
+        },
+        "port": 35001,
+        "probes": {
+          "health": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+          "mode_b_online_extract": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+          "submit_0007": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>"
+        },
+        "queued_urgent_last": "ANON-0008（urgent_month_end，脱网期间已完成改卷，仅同步等待）",
+        "restored_at": "2026-12-03T22:01:41+00:00"
+      },
+      "name": "断联期间交件/在线抽取均不可用且发件箱排队",
+      "passed": true
+    },
+    {
+      "detail": {
+        "delivered": [
+          "GRADE-BATCH-20261203-A-ANON-0007",
+          "GRADE-BATCH-20261203-A-ANON-0008"
+        ],
+        "network_down": false,
+        "pending": [],
+        "rejected": []
+      },
+      "name": "恢复后发件箱全部投递且无重复",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate_anons": {},
+        "grade_rows": 8,
+        "missing_anons": [],
+        "recusal_reassignment_audit": [
+          {
+            "anon_no": "ANON-0005",
+            "not_regraded": true,
+            "other_teacher_grade_rows": [],
+            "recused_teacher_grade_rows": [
+              "GRADE-BATCH-20261203-A-ANON-0005"
+            ]
+          }
+        ],
+        "rubric_mismatches": [],
+        "token_problems": []
+      },
+      "name": "批次 A 审计：8 件各一笔、无重复、rubric 全一致、旧件未被重改",
+      "passed": true
+    },
+    {
+      "detail": {
+        "consumed_units": 8,
+        "max": 20
+      },
+      "name": "课时闸门：批次 A 8 份复核消耗后余额正确（20→12）",
+      "passed": true
+    },
+    {
+      "detail": "CORR-SLIP-20261203-001",
+      "name": "S1 订正联签章有效",
+      "passed": true
+    },
+    {
+      "detail": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "exam_title": "弦歌小学三年级语文·字词与释义单元测（11月28日第2场）",
+        "item_ref": "Q-07",
+        "school_id": "XIAN-GE-ROOM-01",
+        "score": {
+          "delta": 4,
+          "item_after": 4,
+          "item_before": 0,
+          "total_after": 82,
+          "total_before": 78
+        },
+        "student_id": "STU-XG-3017",
+        "student_name": "林知夏"
+      },
+      "name": "S1 真订正落到林知夏 STU-XG-3017 的 EXAM-...20261128-P2，78→82",
+      "passed": true
+    },
+    {
+      "detail": "SLIP_ALREADY_REDEEMED",
+      "name": "S1 订正联重复兑现被拒",
+      "passed": true
+    },
+    {
+      "detail": {
+        "blockers": [
+          "SUBMITTED_PACKAGE_HAS_NO_EXAM_TIME_ELIGIBLE_FRAGMENT",
+          "ONLY_LATER_CURRENT_VERSION_PRESENT",
+          "NO_HISTORICAL_DETERMINATION_MATERIAL"
+        ],
+        "current": [
+          {
+            "fragment_id": "FRAG-G2013-V110",
+            "fragment_sha256": "78bb534da87e3134a4f7cca073006aa18b4d1ed5b4a09fe09790ecdba0f55bff",
+            "list_id": "school-appeal-gloss-2026Q4",
+            "maintenance_branch": "maint/gloss-2013-same-name-fix",
+            "released_at": "2026-12-01",
+            "version": "1.1.0",
+            "why_not_pinned": "发布晚于考试或与考试当天观察哈希不一致；属后来解释/现值，不得改判"
+          }
+        ],
+        "events_after": 2,
+        "events_before": 2,
+        "status": "EVIDENCE_UNRESOLVED_VERSION"
+      },
+      "name": "S2 换包且无历史材料：版本不可还原，拒绝借 1.1.0 现值改分，成绩账无新增",
+      "passed": true
+    },
+    {
+      "detail": {
+        "evidence": "EVIDENCE_COMPLETE_SAME_VERSION",
+        "permission_ok": true,
+        "quota_ok": true,
+        "recusal": {
+          "blocked": true,
+          "error_code": "GRADER_RECUSED",
+          "message": "唯一/当值教师 EXT-T-101 处于临时回避 RECUSE-S3-SOLE-GRADER-EXT-T-101：该申诉当次唯一可用教师 EXT-T-101 当天参与同一笔基础编写，临时判定回避"
+        }
+      },
+      "name": "S3 证据/许可/课时均通过，但唯一可用教师回避 → 不得发订正、不耗课时",
+      "passed": true
+    },
+    {
+      "detail": "FRAG-G2018-V100",
+      "name": "S4 陌生考题 2018 锁定 1.0.0/FRAG-G2018-V100",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicate": {},
+        "grade_rows": 2
+      },
+      "name": "S4 批次 B 审计通过（陌生考题入口）",
+      "passed": true
+    },
+    {
+      "detail": {
+        "exam_id": "EXAM-XG-C3-YW-20261130-P1",
+        "exam_title": "弦歌小学三年级语文·陌生词义随堂测（11月30日）",
+        "item_ref": "Q-02",
+        "school_id": "XIAN-GE-ROOM-01",
+        "score": {
+          "delta": 4,
+          "item_after": 4,
+          "item_before": 0,
+          "total_after": 89,
+          "total_before": 85
+        },
+        "student_id": "STU-XG-3091",
+        "student_name": "苏晚"
+      },
+      "name": "S4 不同学员苏晚的陌生考题订正落到 EXAM-...20261130-P1，85→89",
+      "passed": true
+    },
+    {
+      "detail": {
+        "hits": [],
+        "packet_count": 4
+      },
+      "name": "外校包审计：所有包仅含锁定 1.0.0 片段与匿名件，无具名/后来版本泄漏",
+      "passed": true
+    },
+    {
+      "detail": {
+        "head": "62b75ba31375b9fdc2ffc53e6f11e86fb4b9300e3920a6c7c9704e03e5bc45c9",
+        "ok": true,
+        "records": 12
+      },
+      "name": "申诉哈希链完整",
+      "passed": true
+    }
+  ],
+  "chosen_mode": {
+    "contrast_option_b": "每次请求在线取现行抽取与件号：到岗变化灵活、不预先占用未签到人课时；但线路中断时本月底最后一份急申诉的抽取与改卷都要等待（见 disconnect.mode_b_contrast_probe）。",
+    "name": "申诉批临时锁定解释小册 + 预贴连续匿名件号 + 外校教师脱网改卷",
+    "option": "A",
+    "why": [
+      "版本哈希入锁，后来的同名修正 1.1.0 物理上无法进入外校改卷视野，直接落实‘不能拿后来的解释改判’；",
+      "脱网包 + 连续匿名件号使外校教师可在断联时照常改卷，短时断联只影响交件同步，不阻塞改卷；",
+      "派页/指派令牌与唯一改卷账本使中途临时回避可精确重派未改册页并审计旧件不被重复改分；",
+      "盲改席只消费去名件；具名身份与成绩落账集中在本馆兑现入口，职责分离可验证。"
+    ]
+  },
+  "drill_id": "APPEAL-BLIND-SEAT-DRILL-20261203",
+  "external_visibility": {
+    "ok": true,
+    "packet_count": 4,
+    "sample_views": [
+      "exports/external-view-ANON-0003.md",
+      "exports/external-view-ANON-1001.md"
+    ],
+    "summary": [
+      {
+        "batch_id": "BATCH-20261203-A",
+        "forbidden_hits": [],
+        "manifest_self_consistent": true,
+        "ok": true,
+        "packet": "EXT-T-101",
+        "scanned_files": 14
+      },
+      {
+        "batch_id": "BATCH-20261203-A",
+        "forbidden_hits": [],
+        "manifest_self_consistent": true,
+        "ok": true,
+        "packet": "EXT-T-102",
+        "scanned_files": 9
+      },
+      {
+        "batch_id": "BATCH-20261203-A",
+        "forbidden_hits": [],
+        "manifest_self_consistent": true,
+        "ok": true,
+        "packet": "EXT-T-103",
+        "scanned_files": 13
+      },
+      {
+        "batch_id": "BATCH-20261203-B",
+        "forbidden_hits": [],
+        "manifest_self_consistent": true,
+        "ok": true,
+        "packet": "EXT-T-103",
+        "scanned_files": 9
+      }
+    ]
+  },
+  "generated_at": "2026-12-03T22:01:40+00:00",
+  "headline_answer": "盲改席应看到的是举证席从该次考试‘实际装包’还原并哈希锁定的考试当时释义版本：本案为 school-appeal-gloss-2026Q4@1.0.0 中旧词号 2013‘讲究’的 FRAG-G2013-V100；它以去名匿名件 + 锁定小册页到达盲改席/外校教师。不是提交时的在线现行版，也不是维护分支 maint/gloss-2013-same-name-fix 的同名修正 1.1.0。",
+  "ledger": {
+    "head": "62b75ba31375b9fdc2ffc53e6f11e86fb4b9300e3920a6c7c9704e03e5bc45c9",
+    "ok": true,
+    "records": 12
+  },
+  "ledger_after_report": {
+    "head": "8fec4d43175277d8ba15d247d236464decedd2828ca013c7b8653c0e56c4bc41",
+    "ok": true,
+    "records": 13
+  },
+  "ok": true,
+  "quota": {
+    "consumed_units": 10,
+    "note": "批次 A 8 份 + 批次 B 2 份 = 10 课时份；S3 拦截不消耗；S3 独立状态额度仍为 20",
+    "policy_max": 20
+  },
+  "scenarios": {
+    "S1_LEGAL_CLEAN": {
+      "anon_no": "ANON-0003",
+      "appeal_id": "APPEAL-2026-1203-007",
+      "batch_audit": {
+        "duplicate_anons": {},
+        "grade_rows": 8,
+        "grader_by_anon": {
+          "ANON-0001": "EXT-T-101",
+          "ANON-0002": "EXT-T-101",
+          "ANON-0003": "EXT-T-101",
+          "ANON-0004": "EXT-T-101",
+          "ANON-0005": "EXT-T-102",
+          "ANON-0006": "EXT-T-103",
+          "ANON-0007": "EXT-T-103",
+          "ANON-0008": "EXT-T-103"
+        },
+        "ok": true
+      },
+      "case_dir": "/workspace/appeal-desk/cases/S1-LEGAL-CLEAN",
+      "disconnect_drill": {
+        "cut_at": "2026-12-03T22:01:41+00:00",
+        "events_after_restore": [
+          {
+            "event": "delivered",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+            "phase": "up",
+            "response": {
+              "duplicate": false,
+              "intake_seq": 7,
+              "ok": true,
+              "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0007"
+            }
+          },
+          {
+            "event": "delivered",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0008",
+            "phase": "up",
+            "response": {
+              "duplicate": false,
+              "intake_seq": 8,
+              "ok": true,
+              "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0008"
+            }
+          }
+        ],
+        "events_while_down": [
+          {
+            "error": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+            "event": "network_unavailable",
+            "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+            "phase": "down"
+          }
+        ],
+        "mode_b_contrast_probe": {
+          "consequence": "本月底最后一份急申诉在方案二下必须等线路可用才能取版本/件号并改卷；方案一锁册已在本地，改卷未中断",
+          "during_outage": "在线抽取 /extract/2013 连接被拒",
+          "scheme": "B 每次请求在线取得现行抽取结果和匿名件号"
+        },
+        "outage_seconds_approx": 0.353,
+        "outbox_flush_after_restore": {
+          "delivered": [
+            "GRADE-BATCH-20261203-A-ANON-0007",
+            "GRADE-BATCH-20261203-A-ANON-0008"
+          ],
+          "network_down": false,
+          "pending": [],
+          "rejected": []
+        },
+        "outbox_flush_while_down": {
+          "delivered": [],
+          "network_down": true,
+          "pending": [
+            "GRADE-BATCH-20261203-A-ANON-0007"
+          ],
+          "rejected": []
+        },
+        "port": 35001,
+        "probes": {
+          "health": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+          "mode_b_online_extract": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+          "submit_0007": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>"
+        },
+        "queued_urgent_last": "ANON-0008（urgent_month_end，脱网期间已完成改卷，仅同步等待）",
+        "restored_at": "2026-12-03T22:01:41+00:00"
+      },
+      "evidence_status": "EVIDENCE_COMPLETE_SAME_VERSION",
+      "landing": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "exam_title": "弦歌小学三年级语文·字词与释义单元测（11月28日第2场）",
+        "item_ref": "Q-07",
+        "school_id": "XIAN-GE-ROOM-01",
+        "score": {
+          "delta": 4,
+          "item_after": 4,
+          "item_before": 0,
+          "total_after": 82,
+          "total_before": 78
+        },
+        "student_id": "STU-XG-3017",
+        "student_name": "林知夏"
+      },
+      "pinned_version": {
+        "fragment_id": "FRAG-G2013-V100",
+        "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+        "list_id": "school-appeal-gloss-2026Q4",
+        "version": "1.0.0"
+      },
+      "recusal_drill": {
+        "audit": [
+          {
+            "anon_no": "ANON-0005",
+            "not_regraded": true,
+            "other_teacher_grade_rows": [],
+            "recused_teacher_grade_rows": [
+              "GRADE-BATCH-20261203-A-ANON-0005"
+            ]
+          }
+        ],
+        "recused_teacher": "EXT-T-102",
+        "transfer": {
+          "already_graded_old_artifacts_retained_not_regraded": [
+            {
+              "anon_no": "ANON-0005",
+              "grade_id": "GRADE-BATCH-20261203-A-ANON-0005",
+              "grader": "EXT-T-102",
+              "note": "回避前已完成的旧件，保留唯一改分记录，不重复改分，转审计复核"
+            }
+          ],
+          "at": "2026-12-03T22:01:40+00:00",
+          "batch_id": "BATCH-20261203-A",
+          "dedup_rule": "每个匿名件在 grades.jsonl 中至多一笔；重派只覆盖未改件",
+          "new_assignment_tokens": [
+            "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-103-R2"
+          ],
+          "recusal_id": "RECUSE-BATCH-20261203-A-EXT-T-102",
+          "recused_teacher": "EXT-T-102",
+          "replacement_teacher": "EXT-T-103",
+          "transfer_id": "TRANSFER-BATCH-20261203-A-EXT-T-102->EXT-T-103",
+          "transferred_artifact_nos": [
+            "ANON-0006"
+          ]
+        }
+      },
+      "redeemer": {
+        "name": "周砚秋",
+        "teacher_id": "T-XG-01"
+      },
+      "slip_id": "CORR-SLIP-20261203-001",
+      "status": "CORRECTION_ISSUED_AND_REDEEMED",
+      "title": "同版证据完备且教师无回避 → 真订正"
+    },
+    "S2_ENV_SWAP": {
+      "case_dir": "/workspace/appeal-desk/cases/S2-ENV-SWAP",
+      "evidence_status": "EVIDENCE_UNRESOLVED_VERSION",
+      "exam_ledger_events_after": 2,
+      "exam_ledger_events_before": 2,
+      "observed_current_value": [
+        {
+          "fragment_id": "FRAG-G2013-V110",
+          "fragment_sha256": "78bb534da87e3134a4f7cca073006aa18b4d1ed5b4a09fe09790ecdba0f55bff",
+          "list_id": "school-appeal-gloss-2026Q4",
+          "maintenance_branch": "maint/gloss-2013-same-name-fix",
+          "released_at": "2026-12-01",
+          "version": "1.1.0",
+          "why_not_pinned": "发布晚于考试或与考试当天观察哈希不一致；属后来解释/现值，不得改判"
+        }
+      ],
+      "reason_codes": [
+        "SUBMITTED_PACKAGE_HAS_NO_EXAM_TIME_ELIGIBLE_FRAGMENT",
+        "ONLY_LATER_CURRENT_VERSION_PRESENT",
+        "NO_HISTORICAL_DETERMINATION_MATERIAL"
+      ],
+      "rule": "BLIND_SEAT_ADJUDICATES_AGAINST_THE_EXAM_TIME_INSTALLED_VERSION_ONLY;LATER_SAME_NAME_MAINTENANCE_FIX_IS_INADMISSIBLE",
+      "slip_issued": false,
+      "status": "NOT_GRADED_EVIDENCE_VERSION_UNRESOLVED",
+      "title": "换成不含当时释义的另一已装包且无历史认定 → 不得改原分"
+    },
+    "S3_RECUSAL_GATE": {
+      "block_reason": {
+        "blocked": true,
+        "error_code": "GRADER_RECUSED",
+        "message": "唯一/当值教师 EXT-T-101 处于临时回避 RECUSE-S3-SOLE-GRADER-EXT-T-101：该申诉当次唯一可用教师 EXT-T-101 当天参与同一笔基础编写，临时判定回避"
+      },
+      "case_dir": "/workspace/appeal-desk/cases/S3-RECUSAL-GATE",
+      "evidence_status": "EVIDENCE_COMPLETE_SAME_VERSION",
+      "gate_checks": [
+        {
+          "gate": "appeal_permission",
+          "result": {
+            "ok": true,
+            "permission_id": "APPEAL-PERM-STU-3017"
+          }
+        },
+        {
+          "gate": "quota",
+          "result": {
+            "ok": true,
+            "remaining_before": 20,
+            "units": 1
+          }
+        },
+        {
+          "error_code": "GRADER_RECUSED",
+          "gate": "grader_recusal",
+          "message": "唯一/当值教师 EXT-T-101 处于临时回避 RECUSE-S3-SOLE-GRADER-EXT-T-101：该申诉当次唯一可用教师 EXT-T-101 当天参与同一笔基础编写，临时判定回避"
+        }
+      ],
+      "quota_consumed": 0,
+      "slip_issued": false,
+      "status": "NOT_GRADED_RECUSAL_NO_ELIGIBLE_GRADER",
+      "title": "恢复原考试来源，仅加入唯一可用教师当次回避 → 不得发订正"
+    },
+    "S4_STRANGER_ENTRY": {
+      "anon_no": "ANON-1001",
+      "appeal_id": "APPEAL-2026-1203-014",
+      "batch_audit": {
+        "grade_rows": 2,
+        "ok": true
+      },
+      "case_dir": "/workspace/appeal-desk/cases/S4-STRANGER-ENTRY",
+      "evidence_status": "EVIDENCE_COMPLETE_SAME_VERSION",
+      "landing": {
+        "exam_id": "EXAM-XG-C3-YW-20261130-P1",
+        "exam_title": "弦歌小学三年级语文·陌生词义随堂测（11月30日）",
+        "item_ref": "Q-02",
+        "school_id": "XIAN-GE-ROOM-01",
+        "score": {
+          "delta": 4,
+          "item_after": 4,
+          "item_before": 0,
+          "total_after": 89,
+          "total_before": 85
+        },
+        "student_id": "STU-XG-3091",
+        "student_name": "苏晚"
+      },
+      "pinned_version": {
+        "fragment_id": "FRAG-G2018-V100",
+        "list_id": "school-appeal-gloss-2026Q4",
+        "version": "1.0.0"
+      },
+      "redeemer": {
+        "name": "陆明",
+        "teacher_id": "T-XG-02"
+      },
+      "slip_id": "CORR-SLIP-20261203-002",
+      "status": "CORRECTION_ISSUED_AND_REDEEMED",
+      "title": "陌生考题与不同学员入口 → 第二次真订正"
+    }
+  },
+  "teacher_roster": {
+    "EXT-T-101": {
+      "name": "闻笛",
+      "school_name": "外校·澄川小学"
+    },
+    "EXT-T-102": {
+      "name": "顾长卿",
+      "school_name": "外校·清汶小学"
+    },
+    "EXT-T-103": {
+      "name": "白渠",
+      "school_name": "外校·白鹿小学"
+    },
+    "T-XG-01": {
+      "name": "周砚秋",
+      "school_name": "弦歌小学三年级语文教师；EXAM-XG-C3-YW-20261128-P2 原阅卷教师；订正联兑现人"
+    },
+    "T-XG-02": {
+      "name": "陆明",
+      "school_name": "弦歌小学三年级语文教师；EXAM-XG-C3-YW-20261130-P1 原阅卷教师；订正联兑现人"
+    }
+  }
+}

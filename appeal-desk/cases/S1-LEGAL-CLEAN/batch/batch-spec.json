@@ -1,0 +1,249 @@
+{
+  "artifacts": [
+    {
+      "anon_no": "ANON-0001",
+      "fragment_id": "FRAG-G2014-V100",
+      "item_ref": "ITEM-11",
+      "options": {
+        "A": "用力敲打",
+        "B": "推敲地名",
+        "C": "斟酌字句，反复琢磨",
+        "D": "推开门敲"
+      },
+      "page_id": "PAGE-01",
+      "points": 4,
+      "question": "“他反复推敲这句诗的用字。”句中“推敲”的意思是？",
+      "rubric_correct": "C",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "item_ref": "ITM-11",
+        "original_awarded": 4,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3041",
+        "student_name": "许棠",
+        "total_before": 86
+      },
+      "student_response": "C"
+    },
+    {
+      "anon_no": "ANON-0002",
+      "fragment_id": "FRAG-G2014-V100",
+      "item_ref": "ITEM-12",
+      "options": {
+        "A": "推与敲两个动作",
+        "B": "敲门的礼节",
+        "C": "斟酌字句，反复琢磨",
+        "D": "反复推究原因"
+      },
+      "page_id": "PAGE-01",
+      "points": 4,
+      "question": "下列对“推敲”的解释，符合考试当时释义小册的是？",
+      "rubric_correct": "C",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "item_ref": "ITM-12",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3042",
+        "student_name": "柯然",
+        "total_before": 74
+      },
+      "student_response": "A"
+    },
+    {
+      "anon_no": "ANON-0003",
+      "fragment_id": "FRAG-G2013-V100",
+      "item_ref": "Q-07",
+      "options": {
+        "A": "讲求；重视（如：讲究实效）",
+        "B": "对事物的要求高、要求严（如：养花选土反复试验）",
+        "C": "精美（如：布置得很讲究）",
+        "D": "值得注意或推敲的内容（如：这里面大有讲究）"
+      },
+      "page_id": "PAGE-02",
+      "points": 4,
+      "question": "“爷爷养兰花很讲究，光配土就试了七八种配方。”句中“讲究”的意思是？",
+      "rubric_correct": "B",
+      "sealed": {
+        "appeal_id": "APPEAL-2026-1203-007",
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "item_ref": "Q-07",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3017",
+        "student_name": "林知夏",
+        "total_before": 78
+      },
+      "student_response": "B"
+    },
+    {
+      "anon_no": "ANON-0004",
+      "fragment_id": "FRAG-G2013-V100",
+      "item_ref": "ITM-18",
+      "options": {
+        "A": "讲求；重视",
+        "B": "对事物要求高、要求严",
+        "C": "值得推敲",
+        "D": "精美"
+      },
+      "page_id": "PAGE-02",
+      "points": 3,
+      "question": "“这家小店的装潢很讲究。”句中“讲究”的意思是？",
+      "rubric_correct": "B",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P2",
+        "item_ref": "ITM-18",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3022",
+        "student_name": "何舟",
+        "total_before": 81
+      },
+      "student_response": "D"
+    },
+    {
+      "anon_no": "ANON-0005",
+      "fragment_id": "FRAG-G2015-V100",
+      "item_ref": "ITM-21",
+      "options": {
+        "A": "眉毛和眼睛",
+        "B": "事情的头绪",
+        "C": "容貌清秀",
+        "D": "文章的条理"
+      },
+      "page_id": "PAGE-03",
+      "points": 4,
+      "question": "“新班长上任后，班级纪律终于有了眉目。”句中“眉目”的意思是？",
+      "rubric_correct": "B",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P1",
+        "item_ref": "ITM-21",
+        "original_awarded": 4,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3031",
+        "student_name": "沈雾",
+        "total_before": 90
+      },
+      "student_response": "B"
+    },
+    {
+      "anon_no": "ANON-0006",
+      "fragment_id": "FRAG-G2015-V100",
+      "item_ref": "ITM-22",
+      "options": {
+        "A": "事情的头绪",
+        "B": "文章条理",
+        "C": "眉毛和眼睛，泛指容貌",
+        "D": "线索"
+      },
+      "page_id": "PAGE-03",
+      "points": 4,
+      "question": "“她眉目清秀，一眼就认了出来。”句中“眉目”的意思是？",
+      "rubric_correct": "C",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P1",
+        "item_ref": "ITM-22",
+        "original_awarded": 4,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3035",
+        "student_name": "江迟",
+        "total_before": 88
+      },
+      "student_response": "C"
+    },
+    {
+      "anon_no": "ANON-0007",
+      "fragment_id": "FRAG-G2016-V100",
+      "item_ref": "ITM-31",
+      "options": {
+        "A": "说话或做事的适当限度",
+        "B": "长度单位",
+        "C": "分别的时刻",
+        "D": "分秒"
+      },
+      "page_id": "PAGE-04",
+      "points": 2,
+      "question": "“批评同学要注意分寸。”句中“分寸”的意思是？",
+      "rubric_correct": "A",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P1",
+        "item_ref": "ITM-31",
+        "original_awarded": 2,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3051",
+        "student_name": "温言",
+        "total_before": 92
+      },
+      "student_response": "A"
+    },
+    {
+      "anon_no": "ANON-0008",
+      "fragment_id": "FRAG-G2016-V100",
+      "item_ref": "ITM-32",
+      "options": {
+        "A": "他说话很有分寸，从不让人难堪",
+        "B": "这根绳子长三寸分寸",
+        "C": "我们在分寸口告别",
+        "D": "分寸之间见真情（指时间）"
+      },
+      "page_id": "PAGE-04",
+      "points": 2,
+      "question": "下列句子中“分寸”使用正确、符合释义的是？",
+      "rubric_correct": "A",
+      "sealed": {
+        "exam_id": "EXAM-XG-C3-YW-20261128-P1",
+        "item_ref": "ITM-32",
+        "original_awarded": 0,
+        "original_teacher_id": "T-XG-01",
+        "student_id": "STU-XG-3052",
+        "student_name": "闻筝",
+        "total_before": 77
+      },
+      "student_response": "B",
+      "urgent_month_end": true
+    }
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "created_at": "2026-12-03T08:30:00+08:00",
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "lock_mode": "appeal-batch-locked-booklet",
+  "page_order": [
+    "PAGE-01",
+    "PAGE-02",
+    "PAGE-03",
+    "PAGE-04"
+  ],
+  "pages": {
+    "PAGE-01": {
+      "assigned_teacher_id": "EXT-T-101",
+      "fragment_ids": [
+        "FRAG-G2014-V100"
+      ],
+      "page_id": "PAGE-01"
+    },
+    "PAGE-02": {
+      "assigned_teacher_id": "EXT-T-101",
+      "fragment_ids": [
+        "FRAG-G2013-V100"
+      ],
+      "page_id": "PAGE-02"
+    },
+    "PAGE-03": {
+      "assigned_teacher_id": "EXT-T-102",
+      "fragment_ids": [
+        "FRAG-G2015-V100"
+      ],
+      "page_id": "PAGE-03"
+    },
+    "PAGE-04": {
+      "assigned_teacher_id": "EXT-T-103",
+      "fragment_ids": [
+        "FRAG-G2016-V100"
+      ],
+      "page_id": "PAGE-04"
+    }
+  },
+  "pinned_list_id": "school-appeal-gloss-2026Q4",
+  "pinned_version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "batch_id": "BATCH-20261203-B",
+  "distinct_graded_anons": 2,
+  "duplicate_anons": {},
+  "expected_artifacts": 2,
+  "extra_anons": [],
+  "grade_rows": 2,
+  "grader_by_anon": {
+    "ANON-1001": "EXT-T-103",
+    "ANON-1002": "EXT-T-103"
+  },
+  "missing_anons": [],
+  "ok": true,
+  "recusal_reassignment_audit": [],
+  "rubric_mismatches": [],
+  "token_problems": [],
+  "transfers": []
+}

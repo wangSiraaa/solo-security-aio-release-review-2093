@@ -1,0 +1,66 @@
+{
+  "anon_no": "ANON-0004",
+  "anonymization": {
+    "removed_fields": [
+      "student_id",
+      "student_name",
+      "school_id",
+      "exam_id",
+      "original_teacher_id",
+      "original_teacher_name",
+      "total_before",
+      "original_awarded",
+      "appeal_id"
+    ],
+    "rule": "盲改席与外校教师只见连续匿名件号；具名身份由本馆兑现入口单独查回"
+  },
+  "batch_id": "BATCH-20261203-A",
+  "continuous_number": "ANON-0004",
+  "grading_rubric": {
+    "basis": "锁定小册 FRAG-G2013-V100@1.0.0 （sha256:44344f2c0e4ffacf…）的义项释义；外校教师按此 rubric 对匿名作答判分",
+    "correct_response": "B",
+    "points": 3
+  },
+  "item_ref": "ITM-18",
+  "locked_explanation": {
+    "fragment_id": "FRAG-G2013-V100",
+    "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+    "gloss": "讲究：①讲求；重视（讲究实效）。②对事物的要求高、要求严（他养花很讲究，选土也要试好几回）。③精美（屋里布置得很讲究）。④值得注意或推敲的内容（这里面大有讲究）。",
+    "list_id": "school-appeal-gloss-2026Q4",
+    "open_to_third_party": true,
+    "senses": [
+      {
+        "example": "讲究实效",
+        "label": "讲求；重视",
+        "sense_no": 1
+      },
+      {
+        "example": "他养花很讲究，选土也要试好几回",
+        "label": "对事物的要求高、要求严",
+        "sense_no": 2
+      },
+      {
+        "example": "屋里布置得很讲究",
+        "label": "精美",
+        "sense_no": 3
+      },
+      {
+        "example": "这里面大有讲究",
+        "label": "值得注意或推敲的内容",
+        "sense_no": 4
+      }
+    ],
+    "version": "1.0.0"
+  },
+  "options": {
+    "A": "讲求；重视",
+    "B": "对事物要求高、要求严",
+    "C": "值得推敲",
+    "D": "精美"
+  },
+  "page_id": "PAGE-02",
+  "points": 3,
+  "question": "“这家小店的装潢很讲究。”句中“讲究”的意思是？",
+  "schema": "blind-seat-anonymous-review-artifact/1",
+  "student_response": "D"
+}

@@ -1,0 +1,27 @@
+{
+  "consumed_units": 10,
+  "consumptions": [
+    {
+      "anon_no": "BATCH-20261203-A",
+      "at": "2026-12-03T22:01:42+00:00",
+      "case_id": "S1-LEGAL-CLEAN",
+      "grade_id": "BATCH-GRADES-BATCH-20261203-A",
+      "units": 8
+    },
+    {
+      "anon_no": "BATCH-20261203-B",
+      "at": "2026-12-03T22:01:42+00:00",
+      "case_id": "S4-STRANGER-ENTRY",
+      "grade_id": "BATCH-GRADES-BATCH-20261203-B",
+      "units": 2
+    }
+  ],
+  "policy": {
+    "max_review_units": 20,
+    "note": "盲改席本周期只能复核 20 份；每完成一笔有效改卷消耗 1 课时份；未完成/被拦截不消耗。",
+    "period": "2026-12",
+    "policy_id": "SEAT-QUOTA-2026-12",
+    "seat": "BLIND-SEAT",
+    "unit": "一份去名复核件完成一笔改卷"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "anon_no": "ANON-0006",
+  "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-103-R2",
+  "batch_id": "BATCH-20261203-A",
+  "expected_awarded": 4,
+  "grade_id": "GRADE-BATCH-20261203-A-ANON-0006",
+  "graded_at": "2026-12-03T22:01:40+00:00",
+  "graded_offline": true,
+  "note": "回避重派后由备份教师 EXT-T-103 按同一锁定 rubric 改判（唯一有效改卷）",
+  "rubric_correct_response": "C",
+  "student_response": "C",
+  "teacher_awarded": 4,
+  "teacher_id": "EXT-T-103",
+  "verdict": "student_answer_matches_pinned_rubric"
+}

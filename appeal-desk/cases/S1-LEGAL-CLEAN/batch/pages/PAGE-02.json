@@ -1,0 +1,42 @@
+{
+  "artifact_nos": [
+    "ANON-0003",
+    "ANON-0004"
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "fragments": [
+    {
+      "fragment_id": "FRAG-G2013-V100",
+      "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+      "gloss": "讲究：①讲求；重视（讲究实效）。②对事物的要求高、要求严（他养花很讲究，选土也要试好几回）。③精美（屋里布置得很讲究）。④值得注意或推敲的内容（这里面大有讲究）。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "讲究实效",
+          "label": "讲求；重视",
+          "sense_no": 1
+        },
+        {
+          "example": "他养花很讲究，选土也要试好几回",
+          "label": "对事物的要求高、要求严",
+          "sense_no": 2
+        },
+        {
+          "example": "屋里布置得很讲究",
+          "label": "精美",
+          "sense_no": 3
+        },
+        {
+          "example": "这里面大有讲究",
+          "label": "值得注意或推敲的内容",
+          "sense_no": 4
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "issued_to_teacher_id": "EXT-T-101",
+  "locked": true,
+  "page_id": "PAGE-02"
+}

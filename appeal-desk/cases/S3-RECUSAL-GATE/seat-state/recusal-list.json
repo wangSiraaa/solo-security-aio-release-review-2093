@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "effective_at": "2026-12-03T09:40:00+08:00",
+      "reason": "该申诉当次唯一可用教师 EXT-T-101 当天参与同一笔基础编写，临时判定回避",
+      "recusal_id": "RECUSE-S3-SOLE-GRADER-EXT-T-101",
+      "relation": "唯一可用教师当次回避关系（任务规定只加入此关系）",
+      "scope": "session:S3-SOLE-GRADER",
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-101"
+    }
+  ],
+  "held_by": "盲改席（独立持有，不向举证席/外校包开放）",
+  "list_id": "RECUSAL-LIST-2026-12",
+  "updated_at": "2026-12-03T22:01:40+00:00"
+}

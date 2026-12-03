@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "canonical": "讲究",
+      "fragment_id": "FRAG-G2013-V110",
+      "fragment_sha256": "78bb534da87e3134a4f7cca073006aa18b4d1ed5b4a09fe09790ecdba0f55bff",
+      "gloss": "讲究：①对事物的认识或做法要求高而严格；精心（他做事很讲究）。②讲求；重视（讲究实效）。③精美。④值得注意或推敲的内容。",
+      "id": "G-2013",
+      "legacy_id": "2013",
+      "open_to_third_party": true,
+      "query": "讲究",
+      "senses": [
+        {
+          "example": "他做事很讲究",
+          "label": "对事物的认识或做法要求高而严格；精心",
+          "sense_no": 1
+        },
+        {
+          "example": "讲究实效",
+          "label": "讲求；重视",
+          "sense_no": 2
+        },
+        {
+          "example": "布置得很讲究",
+          "label": "精美",
+          "sense_no": 3
+        },
+        {
+          "example": "这里面大有讲究",
+          "label": "值得注意或推敲的内容",
+          "sense_no": 4
+        }
+      ]
+    }
+  ],
+  "format": "mojiao-dictionary/2",
+  "list_id": "school-appeal-gloss-2026Q4",
+  "maintenance_branch": "maint/gloss-2013-same-name-fix",
+  "publisher": "虚构·文枢出版社（课堂释义分册）",
+  "released_at": "2026-12-01",
+  "same_name_correction_note": "与 1.0.0 同 list_id、同旧词号 2013、同查询‘讲究’的同名修正；义项排序与措辞调整。它是维护分支后来的解释，不能用于 2026-11-28 考试的改判。",
+  "update_type": "maintenance-same-name-correction",
+  "version": "1.1.0"
+}

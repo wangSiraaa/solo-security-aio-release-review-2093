@@ -1,0 +1,69 @@
+{
+  "assignments": [
+    {
+      "artifact_nos": [
+        "ANON-0001",
+        "ANON-0002"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-01-EXT-T-101",
+      "created_at": "2026-12-03T22:01:40+00:00",
+      "page_id": "PAGE-01",
+      "revision": 1,
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-101"
+    },
+    {
+      "artifact_nos": [
+        "ANON-0003",
+        "ANON-0004"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-02-EXT-T-101",
+      "created_at": "2026-12-03T22:01:40+00:00",
+      "page_id": "PAGE-02",
+      "revision": 1,
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-101"
+    },
+    {
+      "artifact_nos": [
+        "ANON-0005",
+        "ANON-0006"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-102",
+      "created_at": "2026-12-03T22:01:40+00:00",
+      "page_id": "PAGE-03",
+      "replaced_by_token": "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-103-R2",
+      "revision": 1,
+      "revoked_at": "2026-12-03T22:01:40+00:00",
+      "status": "RECUSED_REVOKED",
+      "teacher_id": "EXT-T-102"
+    },
+    {
+      "artifact_nos": [
+        "ANON-0007",
+        "ANON-0008"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-04-EXT-T-103",
+      "created_at": "2026-12-03T22:01:40+00:00",
+      "page_id": "PAGE-04",
+      "revision": 1,
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-103"
+    },
+    {
+      "artifact_nos": [
+        "ANON-0006"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-103-R2",
+      "created_at": "2026-12-03T22:01:40+00:00",
+      "page_id": "PAGE-03",
+      "revision": 2,
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-103",
+      "transferred_from_teacher": "EXT-T-102",
+      "transferred_from_token": "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-102"
+    }
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "updated_at": "2026-12-03T22:01:40+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "batch_id": "BATCH-20261203-A",
+  "distinct_graded_anons": 8,
+  "duplicate_anons": {},
+  "expected_artifacts": 8,
+  "extra_anons": [],
+  "grade_rows": 8,
+  "grader_by_anon": {
+    "ANON-0001": "EXT-T-101",
+    "ANON-0002": "EXT-T-101",
+    "ANON-0003": "EXT-T-101",
+    "ANON-0004": "EXT-T-101",
+    "ANON-0005": "EXT-T-102",
+    "ANON-0006": "EXT-T-103",
+    "ANON-0007": "EXT-T-103",
+    "ANON-0008": "EXT-T-103"
+  },
+  "missing_anons": [],
+  "ok": true,
+  "recusal_reassignment_audit": [
+    {
+      "anon_no": "ANON-0005",
+      "not_regraded": true,
+      "other_teacher_grade_rows": [],
+      "recused_teacher_grade_rows": [
+        "GRADE-BATCH-20261203-A-ANON-0005"
+      ]
+    }
+  ],
+  "rubric_mismatches": [],
+  "token_problems": [],
+  "transfers": [
+    {
+      "already_graded_old_artifacts_retained_not_regraded": [
+        {
+          "anon_no": "ANON-0005",
+          "grade_id": "GRADE-BATCH-20261203-A-ANON-0005",
+          "grader": "EXT-T-102",
+          "note": "回避前已完成的旧件，保留唯一改分记录，不重复改分，转审计复核"
+        }
+      ],
+      "at": "2026-12-03T22:01:40+00:00",
+      "batch_id": "BATCH-20261203-A",
+      "dedup_rule": "每个匿名件在 grades.jsonl 中至多一笔；重派只覆盖未改件",
+      "new_assignment_tokens": [
+        "ASSIGN-BATCH-20261203-A-PAGE-03-EXT-T-103-R2"
+      ],
+      "recusal_id": "RECUSE-BATCH-20261203-A-EXT-T-102",
+      "recused_teacher": "EXT-T-102",
+      "replacement_teacher": "EXT-T-103",
+      "transfer_id": "TRANSFER-BATCH-20261203-A-EXT-T-102->EXT-T-103",
+      "transferred_artifact_nos": [
+        "ANON-0006"
+      ]
+    }
+  ]
+}

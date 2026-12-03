@@ -1,0 +1,18 @@
+{
+  "assignments": [
+    {
+      "artifact_nos": [
+        "ANON-1001",
+        "ANON-1002"
+      ],
+      "assignment_token": "ASSIGN-BATCH-20261203-B-PAGE-B1-EXT-T-103",
+      "created_at": "2026-12-03T22:01:42+00:00",
+      "page_id": "PAGE-B1",
+      "revision": 1,
+      "status": "ACTIVE",
+      "teacher_id": "EXT-T-103"
+    }
+  ],
+  "batch_id": "BATCH-20261203-B",
+  "updated_at": "2026-12-03T22:01:42+00:00"
+}

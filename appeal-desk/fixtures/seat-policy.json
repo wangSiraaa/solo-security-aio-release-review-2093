@@ -1,0 +1,8 @@
+{
+  "max_review_units": 20,
+  "note": "盲改席本周期只能复核 20 份；每完成一笔有效改卷消耗 1 课时份；未完成/被拦截不消耗。",
+  "period": "2026-12",
+  "policy_id": "SEAT-QUOTA-2026-12",
+  "seat": "BLIND-SEAT",
+  "unit": "一份去名复核件完成一笔改卷"
+}

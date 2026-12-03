@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "gate": "appeal_permission",
+      "result": {
+        "ok": true,
+        "permission_id": "APPEAL-PERM-STU-3017"
+      }
+    },
+    {
+      "gate": "quota",
+      "result": {
+        "ok": true,
+        "remaining_before": 20,
+        "units": 1
+      }
+    },
+    {
+      "error_code": "GRADER_RECUSED",
+      "gate": "grader_recusal",
+      "message": "唯一/当值教师 EXT-T-101 处于临时回避 RECUSE-S3-SOLE-GRADER-EXT-T-101：该申诉当次唯一可用教师 EXT-T-101 当天参与同一笔基础编写，临时判定回避"
+    }
+  ],
+  "seat_snapshot": {
+    "consumed_units": 0,
+    "max_review_units": 20,
+    "state_dir": "/workspace/appeal-desk/cases/S3-RECUSAL-GATE/seat-state"
+  }
+}

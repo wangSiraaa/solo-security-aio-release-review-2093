@@ -1,0 +1,21 @@
+{
+  "bundle_id": "qianzi-appeal-gloss-fix-1.1.0",
+  "created_at": "2026-12-03T00:00:00+00:00",
+  "entrypoint": "mojiao.native_legacy:resolve",
+  "environment_id": "ENV-B-CURRENT-SAME-NAME-FIX-20261201",
+  "file_count": 12,
+  "files": {
+    "classroom.json": "0d36b992678431d1ddc8742ddb01b3398cf324ee965cf0dffddf8691c9eb21e0",
+    "contracts/caller-legacy-wordid-v1.json": "14ccd31d105a01cc9d5bb49c298977b8b2debf31fad677dd89686c432abaf01f",
+    "endorsements/END-QIANZI-BRANCH-1396.json": "90bfb48a916b972a1562a7f076c34d228cc5c16b21b5057c9d82566606c70b1b",
+    "endorsements/PUBLISHER.pub": "1ea86de85d29d4e7e3d73bf7934e8ab51b11a06ff03274b6d81b3e1626f78d63",
+    "mojiao/__init__.py": "7e3999b274d49478e8fffbffcf05bcb10d6d2c7325e49da1f3b7c169ef3264d5",
+    "mojiao/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "mojiao/cli.py": "631297e19a9fee2be35d57afac78e0337d226b424bce332b88467cf29d26dd7a",
+    "mojiao/config.py": "8f04c01640ce336f09971d0ffeaecceec0e7d4f54017f1e5d8b6e6b86779c75b",
+    "mojiao/dictionary.py": "d5b1b9a799738f9d92e74e2d0a43fa7306fb73cdb87f5c093753ee1a969c687c",
+    "mojiao/legacy_bundled.py": "90508acb747f66f4e89065d035517439767646934aafb3d0b22cbe92371268f4",
+    "mojiao/native_legacy.py": "0b44ad18beb3864a072f40331c16b960c347daffa54b5008d4d5839d96c2ce51",
+    "wordlists/school-appeal-gloss-fixed-1.1.0.json": "6444c652abb02ad332d5ce0fa02e4d89648aff8af357cc1ce5a96b19200c566b"
+  }
+}

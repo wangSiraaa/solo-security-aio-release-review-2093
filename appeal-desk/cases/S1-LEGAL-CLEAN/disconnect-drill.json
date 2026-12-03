@@ -1,0 +1,66 @@
+{
+  "cut_at": "2026-12-03T22:01:41+00:00",
+  "events_after_restore": [
+    {
+      "event": "delivered",
+      "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+      "phase": "up",
+      "response": {
+        "duplicate": false,
+        "intake_seq": 7,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0007"
+      }
+    },
+    {
+      "event": "delivered",
+      "grade_id": "GRADE-BATCH-20261203-A-ANON-0008",
+      "phase": "up",
+      "response": {
+        "duplicate": false,
+        "intake_seq": 8,
+        "ok": true,
+        "received_grade_id": "GRADE-BATCH-20261203-A-ANON-0008"
+      }
+    }
+  ],
+  "events_while_down": [
+    {
+      "error": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+      "event": "network_unavailable",
+      "grade_id": "GRADE-BATCH-20261203-A-ANON-0007",
+      "phase": "down"
+    }
+  ],
+  "mode_b_contrast_probe": {
+    "consequence": "本月底最后一份急申诉在方案二下必须等线路可用才能取版本/件号并改卷；方案一锁册已在本地，改卷未中断",
+    "during_outage": "在线抽取 /extract/2013 连接被拒",
+    "scheme": "B 每次请求在线取得现行抽取结果和匿名件号"
+  },
+  "outage_seconds_approx": 0.353,
+  "outbox_flush_after_restore": {
+    "delivered": [
+      "GRADE-BATCH-20261203-A-ANON-0007",
+      "GRADE-BATCH-20261203-A-ANON-0008"
+    ],
+    "network_down": false,
+    "pending": [],
+    "rejected": []
+  },
+  "outbox_flush_while_down": {
+    "delivered": [],
+    "network_down": true,
+    "pending": [
+      "GRADE-BATCH-20261203-A-ANON-0007"
+    ],
+    "rejected": []
+  },
+  "port": 35001,
+  "probes": {
+    "health": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+    "mode_b_online_extract": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>",
+    "submit_0007": "NETWORK_UNAVAILABLE: <urlopen error [Errno 111] Connection refused>"
+  },
+  "queued_urgent_last": "ANON-0008（urgent_month_end，脱网期间已完成改卷，仅同步等待）",
+  "restored_at": "2026-12-03T22:01:41+00:00"
+}

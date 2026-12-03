@@ -1,0 +1,34 @@
+{
+  "exam_ledger_path": "/workspace/appeal-desk/exams/EXAM-XG-C3-YW-20261130-P1.json",
+  "landing": {
+    "exam_id": "EXAM-XG-C3-YW-20261130-P1",
+    "exam_title": "弦歌小学三年级语文·陌生词义随堂测（11月30日）",
+    "item_ref": "Q-02",
+    "school_id": "XIAN-GE-ROOM-01",
+    "score": {
+      "delta": 4,
+      "item_after": 4,
+      "item_before": 0,
+      "total_after": 89,
+      "total_before": 85
+    },
+    "student_id": "STU-XG-3091",
+    "student_name": "苏晚"
+  },
+  "note": "订正已落入该学员本次考试的成绩账本；具名身份仅在本兑现入口解析。",
+  "pinned_version": {
+    "fragment_id": "FRAG-G2018-V100",
+    "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b",
+    "list_id": "school-appeal-gloss-2026Q4",
+    "rule": "考试当时实际装包还原版本；后来同名修正未采用",
+    "version": "1.0.0"
+  },
+  "receipt_id": "REDEEM-CORR-SLIP-20261203-002",
+  "redeemed_at": "2026-12-03T22:01:42+00:00",
+  "redeemer": {
+    "name": "陆明",
+    "teacher_id": "T-XG-02"
+  },
+  "slip_id": "CORR-SLIP-20261203-002",
+  "status": "REDEEMED"
+}

@@ -1,0 +1,18 @@
+{
+  "file_count": 12,
+  "files": {
+    "README.md": "e6f190e919b0779ec74cf21eb58e03195f0007d5b09b23fb0eb57be677f740fb",
+    "TRANSFER-ADDENDUM.md": "0e06b8274225e965f009b6ef8ecc10ee5bced6cadb1b4f3061e5fc6cf087c9fc",
+    "artifacts/ANON-0006.json": "803a04e2fdcd81b15805f60cb1fbb7588d5da3b874dab5344c1f305cdbcdb907",
+    "artifacts/ANON-0007.json": "5d3a40facc0eaae59cf64e9c53fbd8af1d4bcf96df231af14f34dd28ba1d2d8b",
+    "artifacts/ANON-0008.json": "c2670223fbeaca9d43c9388511aa74c81075dc0430e256cf2e42318e30489460",
+    "booklet-lock.sealed.json": "67ce3379648b51d34b755dca6359ef57aed090c1834e1d4e92908db009403c53",
+    "filled-grades/ANON-0006.grade.json": "8e8dd389a486229a7e8471b1ea8a0fe371d64819148942512bf427ed254096c2",
+    "filled-grades/ANON-0007.grade.json": "6a9ffdd9f6731061bdfbc78c78aea762effe98fce4430178c06f6c48bbb2ea79",
+    "filled-grades/ANON-0008.grade.json": "f4745c795130cb667ef2dab1f0cddcbaa5dcfdeadbd1e8afe4a82a020f705262",
+    "grading-sheet.template.json": "2672530a6c1eecb77c3fd777db2afa69bda0a837b0d9ec1f982a37a0d62ab590",
+    "pages/PAGE-03-R2.json": "809f8aea8d784abfa450847fceed345dbd69a703d301f4dfa433030a92872c42",
+    "pages/PAGE-04.json": "a1462bde614c31baa6f2b34c651db0ad70feb7e5e9411af5c0557f280d516170"
+  },
+  "packet": "EXT-T-103"
+}

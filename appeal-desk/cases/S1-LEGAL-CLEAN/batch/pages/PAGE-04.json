@@ -1,0 +1,27 @@
+{
+  "artifact_nos": [
+    "ANON-0007",
+    "ANON-0008"
+  ],
+  "batch_id": "BATCH-20261203-A",
+  "booklet_id": "BOOKLET-LOCK-20261203-A",
+  "fragments": [
+    {
+      "fragment_id": "FRAG-G2016-V100",
+      "fragment_sha256": "3fc1d692414aa548a44e3ba9de6a9ac22daa84ef7c516836f99699339e422e19",
+      "gloss": "分寸：说话或做事的适当限度。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "说话要有分寸",
+          "label": "说话或做事的适当限度",
+          "sense_no": 1
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "issued_to_teacher_id": "EXT-T-103",
+  "locked": true,
+  "page_id": "PAGE-04"
+}

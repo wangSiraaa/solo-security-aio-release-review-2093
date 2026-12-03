@@ -1,0 +1,120 @@
+{
+  "entries": [
+    {
+      "canonical": "讲究",
+      "fragment_id": "FRAG-G2013-V100",
+      "fragment_sha256": "44344f2c0e4ffacf7d446d7f9d55cd87fcf0ce54885e768a9282be19bd39c4d8",
+      "gloss": "讲究：①讲求；重视（讲究实效）。②对事物的要求高、要求严（他养花很讲究，选土也要试好几回）。③精美（屋里布置得很讲究）。④值得注意或推敲的内容（这里面大有讲究）。",
+      "id": "G-2013",
+      "legacy_id": "2013",
+      "open_to_third_party": true,
+      "query": "讲究",
+      "senses": [
+        {
+          "example": "讲究实效",
+          "label": "讲求；重视",
+          "sense_no": 1
+        },
+        {
+          "example": "他养花很讲究，选土也要试好几回",
+          "label": "对事物的要求高、要求严",
+          "sense_no": 2
+        },
+        {
+          "example": "屋里布置得很讲究",
+          "label": "精美",
+          "sense_no": 3
+        },
+        {
+          "example": "这里面大有讲究",
+          "label": "值得注意或推敲的内容",
+          "sense_no": 4
+        }
+      ]
+    },
+    {
+      "canonical": "推敲",
+      "fragment_id": "FRAG-G2014-V100",
+      "fragment_sha256": "9795f3f180cba5191eeb506ec53699a80b61ef0b152e3beb234d86f0ac473d07",
+      "gloss": "推敲：比喻斟酌字句，反复琢磨。",
+      "id": "G-2014",
+      "legacy_id": "2014",
+      "open_to_third_party": true,
+      "query": "推敲",
+      "senses": [
+        {
+          "example": "推敲诗句",
+          "label": "斟酌字句，反复琢磨",
+          "sense_no": 1
+        }
+      ]
+    },
+    {
+      "canonical": "眉目",
+      "fragment_id": "FRAG-G2015-V100",
+      "fragment_sha256": "78ab5c760a63d3f24836b8b12b31db1da33e9aa7c9ef1dd64523fc1fe8cd0126",
+      "gloss": "眉目：①眉毛和眼睛，泛指容貌（眉目清秀）。②事情的头绪（事情有了眉目）。",
+      "id": "G-2015",
+      "legacy_id": "2015",
+      "open_to_third_party": true,
+      "query": "眉目",
+      "senses": [
+        {
+          "example": "眉目清秀",
+          "label": "眉毛和眼睛，泛指容貌",
+          "sense_no": 1
+        },
+        {
+          "example": "事情有了眉目",
+          "label": "事情的头绪",
+          "sense_no": 2
+        }
+      ]
+    },
+    {
+      "canonical": "分寸",
+      "fragment_id": "FRAG-G2016-V100",
+      "fragment_sha256": "3fc1d692414aa548a44e3ba9de6a9ac22daa84ef7c516836f99699339e422e19",
+      "gloss": "分寸：说话或做事的适当限度。",
+      "id": "G-2016",
+      "legacy_id": "2016",
+      "open_to_third_party": true,
+      "query": "分寸",
+      "senses": [
+        {
+          "example": "说话要有分寸",
+          "label": "说话或做事的适当限度",
+          "sense_no": 1
+        }
+      ]
+    },
+    {
+      "canonical": "酝酿",
+      "fragment_id": "FRAG-G2018-V100",
+      "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b",
+      "gloss": "酝酿：①造酒的发酵过程。②比喻做准备工作（方案还在班委中酝酿；酝酿候选人）。",
+      "id": "G-2018",
+      "legacy_id": "2018",
+      "open_to_third_party": true,
+      "query": "酝酿",
+      "senses": [
+        {
+          "example": "酿酒要经过酝酿",
+          "label": "造酒的发酵过程",
+          "sense_no": 1
+        },
+        {
+          "example": "方案还在班委中酝酿",
+          "label": "比喻做准备工作",
+          "sense_no": 2
+        }
+      ]
+    }
+  ],
+  "format": "mojiao-dictionary/2",
+  "lineage": "课堂改卷申诉演练·考试当时安装释义版本",
+  "list_id": "school-appeal-gloss-2026Q4",
+  "publisher": "虚构·文枢出版社（课堂释义分册）",
+  "released_at": "2026-11-18",
+  "version": "1.0.0"
+}

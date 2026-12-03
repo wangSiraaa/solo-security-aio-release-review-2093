@@ -1,0 +1,10 @@
+{
+  "caller_contract": "caller/legacy-wordid-v1",
+  "classroom_id": "EXAM-ENV-A-GLOSS-20261128",
+  "display_name": "虚构·弦歌小学 字词释义考试装包 A（2026-11-28 考试真实来源）",
+  "entrypoint": "mojiao.native_legacy:resolve",
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "external_lookup_enabled": false,
+  "network_policy": "deny",
+  "wordlist_glob": "wordlists/*.json"
+}

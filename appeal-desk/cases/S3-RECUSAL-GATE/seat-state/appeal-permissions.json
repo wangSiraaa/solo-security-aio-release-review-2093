@@ -1,0 +1,34 @@
+{
+  "permission_issuer": "本馆·学员申诉许可台（盲改席独立持有）",
+  "permissions": [
+    {
+      "allowed": true,
+      "issued_at": "2026-12-02T18:00:00+08:00",
+      "permission_id": "APPEAL-PERM-STU-3017",
+      "student_id": "STU-XG-3017",
+      "valid_until": "2026-12-10T23:59:59+08:00",
+      "window_exam_ids": [
+        "EXAM-XG-C3-YW-20261128-P2"
+      ]
+    },
+    {
+      "allowed": true,
+      "issued_at": "2026-12-02T18:05:00+08:00",
+      "permission_id": "APPEAL-PERM-STU-3091",
+      "student_id": "STU-XG-3091",
+      "valid_until": "2026-12-10T23:59:59+08:00",
+      "window_exam_ids": [
+        "EXAM-XG-C3-YW-20261130-P1"
+      ]
+    },
+    {
+      "allowed": false,
+      "deny_reason": "不在本期课堂改卷申诉受理名单",
+      "issued_at": "2026-12-03T08:00:00+08:00",
+      "permission_id": "APPEAL-PERM-STU-9999",
+      "student_id": "STU-XG-9999",
+      "valid_until": "2026-12-10T23:59:59+08:00",
+      "window_exam_ids": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "artifact_nos": [
+    "ANON-1001",
+    "ANON-1002"
+  ],
+  "batch_id": "BATCH-20261203-B",
+  "booklet_id": "BOOKLET-LOCK-20261203-B",
+  "fragments": [
+    {
+      "fragment_id": "FRAG-G2018-V100",
+      "fragment_sha256": "4b2bd2d732af239bc522b3ceeb38f9f0b025421049f4ab50232b4bbd1c49343b",
+      "gloss": "酝酿：①造酒的发酵过程。②比喻做准备工作（方案还在班委中酝酿；酝酿候选人）。",
+      "list_id": "school-appeal-gloss-2026Q4",
+      "senses": [
+        {
+          "example": "酿酒要经过酝酿",
+          "label": "造酒的发酵过程",
+          "sense_no": 1
+        },
+        {
+          "example": "方案还在班委中酝酿",
+          "label": "比喻做准备工作",
+          "sense_no": 2
+        }
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "issued_to_teacher_id": "EXT-T-103",
+  "locked": true,
+  "page_id": "PAGE-B1"
+}

@@ -1,0 +1,46 @@
+{
+  "environment_id": "ENV-A-XG-GLOSS-EXAM-20261128",
+  "exam_id": "EXAM-XG-C3-YW-20261128-P1",
+  "held_at": "2026-11-28T08:30:00+08:00",
+  "original_teacher_id": "T-XG-01",
+  "school_id": "XIAN-GE-ROOM-01",
+  "score_ledger_events": [
+    {
+      "at": "2026-11-29T16:20:00+08:00",
+      "results": [
+        {
+          "items": {
+            "ITM-21": {
+              "awarded": 4,
+              "note": "原判正确",
+              "reference_version": "1.0.0",
+              "score": 4,
+              "student_response": "B"
+            }
+          },
+          "student_id": "STU-XG-3031",
+          "student_name": "沈雾",
+          "total_before": 90
+        },
+        {
+          "items": {
+            "ITM-22": {
+              "awarded": 4,
+              "note": "原判正确",
+              "reference_version": "1.0.0",
+              "score": 4,
+              "student_response": "C"
+            }
+          },
+          "student_id": "STU-XG-3035",
+          "student_name": "江迟",
+          "total_before": 88
+        }
+      ],
+      "seq": 1,
+      "teacher_id": "T-XG-01",
+      "type": "ORIGINAL_GRADING"
+    }
+  ],
+  "title": "弦歌小学三年级语文·字词与释义单元测（11月28日第1场）"
+}
